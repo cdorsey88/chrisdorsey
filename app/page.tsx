@@ -348,38 +348,44 @@ export default function ChrisDorseySite() {
               />
             </a>
             <div className="flex-1" style={{ minWidth: 260 }}>
-              <p
-                className="inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs uppercase tracking-widest font-bold px-3 py-1 rounded-2xl md:rounded-full mb-2"
-                style={{ background: INK, color: ACID }}
-              >
-                <span style={{ opacity: 0.7 }}>Featured in</span>
+              <div className="flex flex-wrap items-center gap-2 mb-2">
+                <span className="text-xs uppercase tracking-widest font-bold mr-1" style={{ color: INK }}>
+                  Featured in
+                </span>
                 <a
                   href="https://coloradosun.com/2026/10/08/new-websites-helps-campers-score-top-campsites-in-colorado/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:underline underline-offset-2"
+                  aria-label="Read the Colorado Sun story"
+                  className="inline-flex items-center rounded-lg transition-transform hover:-translate-y-0.5"
+                  style={{ background: PAPER, border: `2px solid ${INK}`, padding: "5px 9px" }}
                 >
-                  The Colorado Sun
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/press/colorado-sun.png" alt="The Colorado Sun" width={103} height={22} style={{ height: 22, width: "auto" }} />
                 </a>
-                <span aria-hidden="true">&middot;</span>
                 <a
                   href="https://www.campsiteranger.com/press#rmpbs"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:underline underline-offset-2"
+                  aria-label="Watch the Rocky Mountain PBS video"
+                  className="inline-flex items-center rounded-lg transition-transform hover:-translate-y-0.5"
+                  style={{ background: PAPER, border: `2px solid ${INK}`, padding: "5px 9px" }}
                 >
-                  Rocky Mountain PBS
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/press/rocky-mountain-pbs.png" alt="Rocky Mountain PBS" width={101} height={22} style={{ height: 22, width: "auto" }} />
                 </a>
-                <span aria-hidden="true">&middot;</span>
                 <a
                   href="https://www.koaa.com/news/local-news/tis-the-season-to-reserve-your-campsite-miss-the-window-and-a-colorado-cancellation-tracker-can-help"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:underline underline-offset-2"
+                  aria-label="Read the KOAA News5 story"
+                  className="inline-flex items-center rounded-lg transition-transform hover:-translate-y-0.5"
+                  style={{ background: PAPER, border: `2px solid ${INK}`, padding: "5px 9px" }}
                 >
-                  KOAA News5
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/press/koaa-news5.png" alt="KOAA News5" width={100} height={22} style={{ height: 22, width: "auto" }} />
                 </a>
-              </p>
+              </div>
               <p className="font-display font-extrabold leading-tight mb-1" style={{ fontSize: "clamp(19px,2.2vw,22px)", color: INK }}>
                 Campsite Ranger gets you into sold-out campgrounds.
               </p>
