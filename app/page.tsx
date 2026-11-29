@@ -348,15 +348,38 @@ export default function ChrisDorseySite() {
               />
             </a>
             <div className="flex-1" style={{ minWidth: 260 }}>
-              <a
-                href="https://coloradosun.com/2026/10/08/new-websites-helps-campers-score-top-campsites-in-colorado/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs uppercase tracking-widest font-bold px-3 py-1 rounded-full mb-2 transition-transform hover:-translate-y-0.5"
+              <p
+                className="inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs uppercase tracking-widest font-bold px-3 py-1 rounded-2xl md:rounded-full mb-2"
                 style={{ background: INK, color: ACID }}
               >
-                Featured in The Colorado Sun <ArrowUpRight className="w-3.5 h-3.5" />
-              </a>
+                <span style={{ opacity: 0.7 }}>Featured in</span>
+                <a
+                  href="https://coloradosun.com/2026/10/08/new-websites-helps-campers-score-top-campsites-in-colorado/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline underline-offset-2"
+                >
+                  The Colorado Sun
+                </a>
+                <span aria-hidden="true">&middot;</span>
+                <a
+                  href="https://www.campsiteranger.com/press#rmpbs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline underline-offset-2"
+                >
+                  Rocky Mountain PBS
+                </a>
+                <span aria-hidden="true">&middot;</span>
+                <a
+                  href="https://www.koaa.com/news/local-news/tis-the-season-to-reserve-your-campsite-miss-the-window-and-a-colorado-cancellation-tracker-can-help"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline underline-offset-2"
+                >
+                  KOAA News5
+                </a>
+              </p>
               <p className="font-display font-extrabold leading-tight mb-1" style={{ fontSize: "clamp(19px,2.2vw,22px)", color: INK }}>
                 Campsite Ranger gets you into sold-out campgrounds.
               </p>
