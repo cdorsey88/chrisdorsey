@@ -391,8 +391,8 @@ export default function ChrisDorseySite() {
               </p>
               <p className="leading-snug" style={{ fontSize: 15, color: "rgba(26,22,19,0.72)" }}>
                 It emails you the moment a cancellation opens your dates on Colorado campsites and permits. A live
-                product with over 600 users and more than 100 paying customers, designed and shipped solo in seven weeks.{" "}
-                <Link href="/writing/how-i-built-campsite-ranger" className="font-semibold underline underline-offset-2" style={{ color: INK }}>
+                product with over 600 users and more than 100 paying customers, designed and shipped solo in seven weeks.<br />
+                <Link href="/writing/how-i-built-campsite-ranger" className="font-semibold whitespace-nowrap underline underline-offset-2" style={{ color: INK }}>
                   How I did it
                 </Link>
               </p>
