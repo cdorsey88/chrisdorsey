@@ -2,6 +2,11 @@
 """
 voice-lint.py — flag AI-writing "tells" in a draft before you publish.
 
+v10 (Dec 1, 2026): Fable 5.1 semicolon density (Arena.ai/The Decoder), Wikipedia
+    Nov 2026 revision (GPT-6 vocab, mid-2026 corrective framings, Title Case headers),
+    CapX editor tells (need-reframe couplet, "on the one hand"), Forbes/GPT-6.2
+    therapist-mode and coaching lines, Gemini 4 Argon email-register leaks (Puter),
+    roadmap openers and recap closers (growthx Nov 18), uniform-paragraph check.
 v9 (Nov 15, 2026): Gemini 4 Argon stock idioms (Graphite Oct 21), Opus 5.5 helper
     register + "not only about", editor-flagged hedges (Poynter Sept 28), false-balance
     templates, chatbot conversational leaks, anaphora check, false-range and
@@ -346,6 +351,19 @@ HARD_REGEX = [
      'chatbot conversational leak: "You\'re absolutely right / Great question / Hope this helps"'),
     (r"\blet'?s (break (it|this|that|these|those) down|unpack (this|that|it|these)|take a closer look)\b",
      'false-casual tour guide: "Let\'s break it down / Let\'s unpack this / Let\'s take a closer look"'),
+    # --- added Dec 1, 2026 (v10) ---
+    (r"\bin this (article|post|piece|guide|essay|issue|newsletter),? (we|I|let'?s|you)('ll| will|'re going to| are going to)? ?(explore|cover|walk|look|break|dive|examine|discuss|unpack|share|show)\b",
+     'roadmap opener: "In this post, we\'ll explore" (tracysheen / Graphite Oct 2026)'),
+    (r"\bdeserves (a (minute|moment|second)( of your (attention|time))?|your (attention|time))\b|\bjumped out at me\b",
+     'quote-highlight narration: "deserves a minute of your attention / jumped out at me" (your June 2026 ban; Arize "deserves a moment")'),
+    (r"\byou'?re not (imagining (it|this|things)|alone( in (this|that|feeling))?)\b",
+     'therapist-mode reassurance: "You\'re not imagining it / You\'re not alone" (Forbes Feb 2026; GPT-6.2 moralizing complaints Nov 2026)'),
+    (r"\b(are you|you'?re) ready to (go deeper|level up|take the (next|first) step|transform|unlock|dive in)\b",
+     'coaching question: "Are you ready to go deeper?" (Forbes Feb 2026)'),
+    (r"\b(doesn'?t|does not|don'?t|do not) need (a|an|the|more|another|any more) [^.!?\n]{1,50}\. (It|We|They|You|That|This|He|She) needs?\b",
+     'need-reframe couplet: "X doesn\'t need a Y. It needs a Z." (CapX editor guide, Aug 2026; the reframe kicker in a new coat)'),
+    (r"\bI am writing to (you )?(because|to|about|regarding|in|on behalf)\b|\bI hope this (email|message|note) finds you\b",
+     'email-register leak: "I am writing to / I hope this email finds you" (Gemini 4 Argon, Puter Oct 19 2026)'),
 ]
 
 # Moralizing / aphoristic closers — only HARD when they appear in the LAST
@@ -393,6 +411,9 @@ CLOSER_REGEX = [
      'closer: "Despite its challenges, ..." (rigid outlook wrap)'),
     (r"\bbottom line\b|\bthe key (is|here is|takeaway is)\b",
      'closer: "the bottom line / the key is" (neat-wrap tee-up)'),
+    # --- added Dec 1, 2026 (v10): growthx Nov 18 / futurefactors recap closers ---
+    (r"\bas we'?(ve| have)? (seen|explored|discussed|covered)\b|\bto (sum up|summari[sz]e|recap)[,:]",
+     'closer: recap tee-up ("as we\'ve seen / to sum up")'),
 ]
 
 # Raw-text HARD checks (run before tag stripping, so hrefs are visible).
@@ -440,6 +461,9 @@ SOFT_VOCAB = [
     "unwavering", "ignite", "ignites",
     # added Nov 15, 2026 (v9): Gemini 4 Argon emphatics (Graphite Oct 21, 2026)
     "fantastic", "unmatched", "incredible",
+    # added Dec 1, 2026 (v10): Wikipedia Nov 2026 GPT-6 list + human-syntax contrast (utilized/authored vs used/wrote)
+    "universally", "prioritize", "prioritizes", "prioritized", "echoed",
+    "utilize", "utilizes", "utilized", "effortless", "effortlessly",
 ]
 SOFT_INTENSIFIERS = ["actually", "genuinely", "truly", "simply", "essentially",
                      "crucially", "notably", "importantly", "fundamentally",
@@ -592,6 +616,29 @@ SOFT_REGEX = [
      'didactic aside: "worth remembering" (downgraded: hit shipped mcp-final-spec and microsoft-copilot posts)'),
     (r"\bgold standard\b",
      'stock idiom: "gold standard" (Gemini 4 Argon, 58x GPT-6 Astra)'),
+    # --- added Dec 1, 2026 (v10) ---
+    (r"\bshould (not )?be (read|treated|understood|seen|taken|viewed|interpreted) as\b[^.!?\n]{1,80}\brather than\b|\bshould not be confused with\b",
+     'corrective framing (GPT-5.6+ per Wikipedia Nov 2026): "should be read as X rather than Y / should not be confused with"'),
+    (r"\bon the one hand\b",
+     'balance scaffold: "on the one hand ... on the other" (CapX editor guide)'),
+    (r"\bevery single\b",
+     'emphatic: "every single" (Opus 5 112x human, Graphite)'),
+    (r"\bas (mentioned|noted|discussed|stated) (above|earlier|before|previously)\b",
+     'self-reference loop: "as mentioned above" (Forbes Feb 2026)'),
+    (r"\bkeep in mind\b",
+     'hedge: "keep in mind" (Gemini 4 Argon, Puter Oct 2026)'),
+    (r"\bwhether you'?re an? [^.!?\n]{1,30} or an? \w+",
+     'false range: "whether you\'re a beginner or an expert" (tracysheen Oct 2026)'),
+    (r"\b(is|are) also (important|worth|critical|key|essential)\b",
+     'both-sides tag: "Y is also important" (tracysheen false-balance shape)'),
+    (r"\bas (clearly|plainly|simply) as (I can|possible)\b",
+     'clarity announcement: "state this as clearly as possible" (Forbes Feb 2026)'),
+    (r"\bthe real (problem|issue|question) (is|here is|isn'?t|was)\b",
+     'tee-up: "the real problem is" (magicpost LinkedIn reach study)'),
+    (r"\bplays an? (key|significant|vital|central|major|important|critical|big) role\b",
+     'stock phrase: "plays a significant role" (growthx Nov 18 2026; crucial-role variant is HARD)'),
+    (r"\bwithout requiring\b|\brather than relying on\b",
+     'GPT-6 Astra tic: "without requiring / rather than relying on" (Graphite 70x/187x)'),
 ]
 
 # ----------------------------------------------------------------------------
@@ -790,6 +837,29 @@ def lint(raw, label):
     one_word = [p for p in paras if len(words(p)) == 1]
     if one_word:
         soft.append(f"  One-word paragraph(s): {', '.join(repr(p[:20]) for p in one_word[:3])} — verdict fragments read as LinkedIn slop.")
+    # --- added Dec 1, 2026 (v10) ---
+    # Semicolon density: the one tic that ROSE in Fable 5.1 (3.7 -> 6.1 per 1,000 words,
+    # Arena.ai via The Decoder, Sept 2026). Your shipped posts: 0-2 per post, max 6.
+    semis = re.sub(r"&#?\w+;", "", full).count(";")
+    if semis >= 5 or semis / wc * 1000 > 5.0:
+        soft.append(f"  Semicolons: {semis} in ~{wc} words — Fable 5.1 doubled its semicolon rate; you average under one per post. Use a period.")
+    # Title Case headers (Wikipedia Signs of AI writing, Style section). Your headers are sentence case.
+    heads = re.findall(r"<h[23][^>]*>([^<]{4,})", raw) + re.findall(r"^\s*#{2,3}\s+(.+)$", raw, re.M)
+    tc = []
+    for h in heads:
+        ws = [w for w in re.findall(r"[A-Za-z][A-Za-z'’-]*", h) if len(w) >= 4]
+        if len(ws) >= 3 and all(w[0].isupper() for w in ws):
+            tc.append(h.strip())
+    if tc:
+        soft.append(f"  Title Case header(s): {'; '.join(repr(h[:40]) for h in tc[:3])} — use sentence case.")
+    # Uniform paragraph length (growthx Nov 18, CapX, futurefactors: paragraphs "the same height").
+    # Your 96 longer posts: cv of paragraph length never below 0.14.
+    plens = [len(words(p)) for p in paras if len(words(p)) >= 8]
+    if len(plens) >= 6:
+        pm = sum(plens) / len(plens)
+        psd = (sum((x - pm) ** 2 for x in plens) / len(plens)) ** 0.5
+        if psd / pm < 0.12:
+            soft.append(f"  Uniform paragraphs: {len(plens)} paragraphs all near {pm:.0f} words (cv {psd/pm:.2f}) — make one long and one short.")
 
     # Self-similarity: compare this post's closer to prior shipped closers.
     closer = nonempty[-1].strip() if nonempty else ""
