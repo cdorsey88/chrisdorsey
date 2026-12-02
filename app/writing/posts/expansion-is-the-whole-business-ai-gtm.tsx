@@ -23,7 +23,7 @@ export const post: Post = {
         <h2>Usage pricing moved the money to after the signature</h2>
         <p>
           Per-seat licensing is{" "}
-          <Link href="/writing/end-of-per-seat-pricing" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">on its way out</Link>, and usage and outcome pricing are taking its place. Under that model a vendor doesn&apos;t bank the value at close. It earns a little at a time, over the next year and a half, and only if the thing works in production and the customer leans on it harder every quarter. The contract you sign in Q1 is a down payment on a number you won&apos;t know until the account has either expanded &mdash; more seats, more workflows, deeper into the org &mdash; or quietly stalled and walked at the first renewal.
+          <Link href="/writing/end-of-per-seat-pricing" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">on its way out</Link>, and usage and outcome pricing are taking its place. Under that model a vendor doesn&apos;t bank the value at close. It earns a little at a time, over the next year and a half, and only if the thing works in production and the customer leans on it harder every quarter. The contract you sign in Q1 is a down payment on a number you won&apos;t know until the account has either expanded &mdash; more seats, more workflows, deeper into the org &mdash; or stalled and walked at the first renewal.
         </p>
         <p>
           So the expansion motion stopped being the encore. It is the business. The land is the cheap part now; the grow is where the revenue is decided.

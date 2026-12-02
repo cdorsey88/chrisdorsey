@@ -78,7 +78,7 @@ export const post: Post = {
         </p>
         <p>
           This means defense has to move first and at a cadence it has never moved at before. Quarterly red-team
-          engagements aren&apos;t just slow &mdash; they are irrelevant. The window between vulnerability discovery and
+          engagements are too slow to matter. The window between vulnerability discovery and
           active exploitation in the wild is collapsing toward zero. If your remediation cycle takes 30 days, an
           adversary with a frontier model has 30 days to find every bug your last pen test missed and use them.
         </p>

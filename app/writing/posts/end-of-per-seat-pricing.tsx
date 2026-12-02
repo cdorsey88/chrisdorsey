@@ -16,13 +16,13 @@ export const post: Post = {
         </p>
         <p>
           <a href="https://www.softwareseni.com/saas-pricing-is-shifting-from-per-seat-to-usage-and-outcome-what-changes-at-your-next-renewal/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Gartner now expects at least 40%</a>{" "}of enterprise software spend to move to usage, agent, or outcome pricing by 2030, with seat-based revenue share sliding from 21% to 15%. Intercom already{" "}
-          <a href="https://www.mindstudio.ai/blog/saas-pricing-ai-agent-era" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">charges 99 cents per resolved ticket</a>. Zendesk prices automated resolutions at a buck-fifty to two dollars each. The model that built every SaaS empire of the last fifteen years, a price per human with a password, is being quietly retired.
+          <a href="https://www.mindstudio.ai/blog/saas-pricing-ai-agent-era" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">charges 99 cents per resolved ticket</a>. Zendesk prices automated resolutions at a buck-fifty to two dollars each. The model that built every SaaS empire of the last fifteen years, a price per human with a password, is being retired.
         </p>
         <p>
           I&apos;ve watched a pricing model die before. At Fastly we sold infrastructure priced on bandwidth, and the per-gigabyte rate fell a little every year because the underlying thing kept commoditizing. You learn fast that when the meter you bill on is sliding toward zero, you don&apos;t win by defending the meter. You win on the stuff the customer can&apos;t get anywhere else, and you&apos;d better know what that is before the renewal.
         </p>
 
-        <h2>What the seat was quietly hiding</h2>
+        <h2>What the seat was hiding</h2>
         <p>
           Per-seat pricing was a beautiful accident. It let you bill for value you couldn&apos;t measure. A company bought 500 licenses, used maybe 300, and nobody audited the gap because the number felt fair. The seat was a proxy. It stood in for &ldquo;this software helps our people do their jobs,&rdquo; and as long as headcount grew, your revenue grew with it whether or not anyone opened the app.
         </p>

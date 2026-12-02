@@ -32,7 +32,7 @@ export const post: Post = {
 
         <h2>What to do before the acquisition email lands</h2>
         <p>
-          If you&apos;re the buyer, know which of your vendors are roll-up-shaped: single-product, profitable, and sticky. In your next renewal, ask what happens to support and the roadmap under a change of control, and get the answer in writing while you still have leverage. If you&apos;re the seller inside a company that just got acquired, get ahead of it. Your customers are reading the same press release and quietly drafting their exit options. The rep who calls first, names the change honestly, and re-earns the relationship keeps the account. The one who pretends nothing happened watches renewals slide while reciting synergy talking points.
+          If you&apos;re the buyer, know which of your vendors are roll-up-shaped: single-product, profitable, and sticky. In your next renewal, ask what happens to support and the roadmap under a change of control, and get the answer in writing while you still have leverage. If you&apos;re the seller inside a company that just got acquired, get ahead of it. Your customers are reading the same press release and drafting their exit options. The rep who calls first, names the change honestly, and re-earns the relationship keeps the account. The one who pretends nothing happened watches renewals slide while reciting synergy talking points.
         </p>
 
         <h2>The read</h2>

@@ -39,7 +39,7 @@ export const post: Post = {
         </p>
         <h2>Three of the nine dimensions are checkable today</h2>
         <p>
-          The document earns its keep below the tier labels. Underneath them sits a disclosure list, and disclosure is verifiable even when the threshold isn&rsquo;t. Three items in particular you can write into a contract this quarter and hold a vendor to without waiting on anybody&rsquo;s certification.
+          The useful part of the document is below the tier labels. Underneath them sits a disclosure list, and disclosure is verifiable even when the threshold isn&rsquo;t. Three items in particular you can write into a contract this quarter and hold a vendor to without waiting on anybody&rsquo;s certification.
         </p>
         <p>
           Query intent coverage. IAB defines four types: informational (&ldquo;what is X&rdquo;), comparison (&ldquo;X vs. Y&rdquo;), recommendation (&ldquo;best X for Y&rdquo;), and transactional (&ldquo;where to buy X&rdquo;). Directional requires two. Decision-grade requires all four, with the distribution disclosed and results segmented by intent type. That segmentation is the most useful thing in the framework for anyone running a category, because &ldquo;best running shoes for flat feet&rdquo; and &ldquo;where to buy X&rdquo; are different problems with different owners and different budgets, and a blended score buries which one you&rsquo;re losing.

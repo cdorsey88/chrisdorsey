@@ -66,8 +66,8 @@ export const post: Post = {
         </p>
         <p>
           I know that is not what your CFO wants to hear. I know &ldquo;change management&rdquo; sounds like a 1998
-          line item on a McKinsey deck that should have been retired a decade ago. The data is clear: that role is more
-          load-bearing for your AI strategy than your next model upgrade. You can have GPT-7 and Claude Opus 6 and
+          line item on a McKinsey deck that should have been retired a decade ago. The data is clear: that role will do more
+          for your AI strategy than your next model upgrade. You can have GPT-7 and Claude Opus 6 and
           whatever Gemini ships next sitting in your tech stack and still produce zero ROI, because nobody on the
           business side has actually changed how the work gets done.
         </p>
@@ -91,7 +91,7 @@ export const post: Post = {
           They are the ones who treated the deployment as an operational redesign and staffed it that way.
         </p>
         <p>
-          This part is brutal and worth saying out loud. If you are in a category where 20% of your competitors are
+          If you are in a category where 20% of your competitors are
           running with a 71% productivity advantage and you are not, you have roughly 18 months before the structural
           cost gap becomes uncrossable without an acquisition. The companies in the leading 20% are reinvesting that
           differential into more product, more sales coverage, more AI deployment. The advantage compounds every

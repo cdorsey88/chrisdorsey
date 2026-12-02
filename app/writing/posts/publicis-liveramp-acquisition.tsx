@@ -67,7 +67,7 @@ export const post: Post = {
         </p>
         <p>
           First, map your exposure. Pull every contract where LiveRamp is a critical dependency: identity resolution,
-          clean-room infrastructure, audience activation. Know what is load-bearing before close.
+          clean-room infrastructure, audience activation. Know which of those the plan depends on before close.
         </p>
         <p>
           Second, ask the LiveRamp account team about data portability post-close. Specifically: if a non-Publicis
@@ -78,7 +78,7 @@ export const post: Post = {
           Third, get a written position from your non-Publicis agency. If WPP, the Omnicom-IPG combination, Dentsu, or
           your independent shop is running your buy, ask them in writing how they plan to use LiveRamp-dependent
           assets in 2026 and 2027. You will find out very quickly whether they have an actual plan or whether they are
-          quietly hoping nobody asks.
+          hoping nobody asks.
         </p>
 
         <h2>The thing nobody is saying out loud</h2>
@@ -90,7 +90,7 @@ export const post: Post = {
           next round of phone calls.
         </p>
         <p>
-          The &ldquo;open&rdquo; internet has had its identity infrastructure quietly consolidated under three or four
+          The &ldquo;open&rdquo; internet has had its identity infrastructure consolidated under three or four
           owners. There is no neutral middle anymore. There hasn&apos;t been for a while. Yesterday just made it
           impossible to keep pretending.
         </p>

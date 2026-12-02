@@ -20,7 +20,7 @@ export const post: Post = {
           <Link href="/writing/walmart-vibe-self-serve-tv-advertising" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">VIZIO for the screen, Vibe for the self-serve buying tool</Link> &mdash; and wiring both into Walmart Connect so the data, the inventory, and the measurement all stay inside the building. Kroger is doing the reverse: taking its most valuable asset, the purchase data, and pushing it out onto a platform it doesn&apos;t own. Same business, two theories of where a retailer&apos;s data is worth the most.
         </p>
         <p>
-          I&apos;ve spent enough time around data partnerships to have watched how this tends to go for the smaller party. You bring the data that makes the targeting work, the platform brings the reach, and over a couple of renewal cycles the platform learns exactly which of your audiences convert and quietly internalizes the value you walked in with. The side that owns the destination usually ends up owning the relationship.
+          I&apos;ve spent enough time around data partnerships to have watched how this tends to go for the smaller party. You bring the data that makes the targeting work, the platform brings the reach, and over a couple of renewal cycles the platform learns exactly which of your audiences convert and absorbs the value you walked in with. The side that owns the destination usually ends up owning the relationship.
         </p>
         <h2>Kroger&apos;s bet is rational anyway</h2>
         <p>
@@ -39,7 +39,7 @@ export const post: Post = {
           Kroger purchase-data audiences inside TikTok is a good targeting tool, and for a brand that sells through Kroger it&apos;s worth testing now while it&apos;s fresh. Bring your own measurement. Don&apos;t let TikTok&apos;s attribution be the only scorecard, push for the sales read tied to Kroger&apos;s loyalty data, and run a holdout so you can separate what the campaign drove from what would have sold regardless.
         </p>
         <p>
-          Walmart and Kroger answered the same question two different ways in the same week. Walmart is betting a retailer&apos;s data is worth the most when the retailer controls the screen it runs on. Kroger is betting it&apos;s worth the most pointed at the largest audience it can reach, wherever that audience happens to live. Both will make money this year. The one to watch is whose data is still their own advantage in five years, and whose has quietly become a feature of somebody else&apos;s platform.
+          Walmart and Kroger answered the same question two different ways in the same week. Walmart is betting a retailer&apos;s data is worth the most when the retailer controls the screen it runs on. Kroger is betting it&apos;s worth the most pointed at the largest audience it can reach, wherever that audience happens to live. Both will make money this year. The one to watch is whose data is still their own advantage in five years, and whose has turned into a feature of somebody else&apos;s platform.
         </p>
       </div>
     ),

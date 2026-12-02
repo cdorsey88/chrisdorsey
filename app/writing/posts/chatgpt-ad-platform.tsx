@@ -11,7 +11,7 @@ export const post: Post = {
     content: (
       <div className="prose-content">
         <p>
-          On May 5, 2026, <a href="https://openai.com/index/new-ways-to-buy-chatgpt-ads/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">OpenAI quietly did something</a>{" "}that will reshape the next decade of digital advertising. They
+          On May 5, 2026, <a href="https://openai.com/index/new-ways-to-buy-chatgpt-ads/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">OpenAI did something</a>{" "}that will reshape the next decade of digital advertising. They
           dropped the $50,000 minimum spend requirement, opened ChatGPT Ads to every U.S. advertiser through
           self-serve, and added cost-per-click bidding. The pilot that started with a handful of enterprise
           brands is now open to everyone.

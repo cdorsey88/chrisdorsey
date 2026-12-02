@@ -21,7 +21,7 @@ export const post: Post = {
           {" "}that briefly made it the most valuable AI startup on earth. Two of the most important companies of the decade are about to file S-1s within weeks of each other. And an S-1 doesn&apos;t care about your narrative. It shows gross margin, cost of revenue, and customer concentration in black and white.
         </p>
         <p>
-          That is the real story here, and it isn&apos;t the valuations. It&apos;s that the AI industry is about to be forced into a level of financial transparency it has spent its entire existence avoiding.
+          The real story here is that the AI industry is about to be forced into a level of financial transparency it has spent its entire existence avoiding.
         </p>
 
         <h2>What the S-1 will actually reveal</h2>

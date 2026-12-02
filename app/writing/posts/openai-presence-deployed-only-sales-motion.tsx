@@ -28,7 +28,7 @@ export const post: Post = {
           The forward-deployed wave has been building all year: Microsoft&rsquo;s{" "}
           <Link href="/writing/microsoft-frontier-company-deployment-is-the-product" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">$2.5 billion Frontier unit</Link>, AWS&rsquo;s $1 billion FDE investment, the{" "}
           <Link href="/writing/ai-labs-pe-deployment-guaranteed-return" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">private-equity deployment ventures</Link>{" "}
-          OpenAI and Anthropic stood up in May. Those were org charts and budgets. Presence is the first time the motion defines the product itself: the SKU is the software plus the humans, inseparable, and the vendor is telling you the second half is load-bearing.
+          OpenAI and Anthropic stood up in May. Those were org charts and budgets. Presence is the first time the motion defines the product itself: the SKU is the software plus the humans, inseparable, and the vendor is telling you the product does not work without the second half.
         </p>
         <h2>The AI SDR category just met its supplier</h2>
         <p>

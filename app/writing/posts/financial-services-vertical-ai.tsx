@@ -36,7 +36,7 @@ export const post: Post = {
 
         <h2>The read</h2>
         <p>
-          If your roadmap still treats audit logging and regulatory alignment as the unglamorous work you&apos;ll add later, move it to the front. In financial services, the boring features are the deal. The vendors who figured that out are quietly signing eight-figure agreements while the flashier demos are still stuck in legal. Build the audit trail like it&apos;s the headline, because to your buyer it already is.
+          If your roadmap still treats audit logging and regulatory alignment as the unglamorous work you&apos;ll add later, move it to the front. In financial services, the boring features are the deal. The vendors who figured that out are signing eight-figure agreements while the flashier demos are still stuck in legal. Build the audit trail like it&apos;s the headline, because to your buyer it already is.
         </p>
       </div>
     ),

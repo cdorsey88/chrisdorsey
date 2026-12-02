@@ -19,7 +19,7 @@ export const post: Post = {
           I think it&apos;s the beginning of the end of the company that got them here.
         </p>
         <p>
-          Not because Oura is bad at what they do &mdash; they&apos;re great at it. <em>Because</em>{" "}they&apos;re great at it. The thing public markets are about to ask of them is incompatible with the thing that made them worth buying in the first place.
+          Oura is great at what it does, and that is exactly the problem. The thing public markets are about to ask of them is incompatible with the thing that made them worth buying in the first place.
         </p>
 
         <h2>The growth math that breaks good companies</h2>
@@ -81,7 +81,7 @@ export const post: Post = {
         </p>
         <p>
           <strong>Capital</strong> is the only honest one. Public markets give you a deeper pool to raise from. But Oura just{" "}
-          <a href="https://techcrunch.com/2025/09/22/oura-ring-maker-raising-875m-series-e-bringing-valuation-to-11b-report-says/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">raised $875M from private investors</a>{" "}eight months ago. They don&apos;t need more money. They need an exit for the people who gave them money.
+          <a href="https://techcrunch.com/2025/09/22/oura-ring-maker-raising-875m-series-e-bringing-valuation-to-11b-report-says/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">raised $875M from private investors</a>{" "}eight months ago. They have money. What they need is an exit for the people who gave it to them.
         </p>
         <p>
           That&apos;s a fine reason to IPO. It&apos;s just not the same reason as &ldquo;we are building a hundred-year company.&rdquo;

@@ -7,7 +7,7 @@ export const post: Post = {
     readTime: "5 min",
     tag: "Sales",
     color: "from-orange-600 to-amber-500",
-    tldr: "On June 30 Anthropic shipped Claude Sonnet 5, its most agentic mid-tier model, at an introductory $2 per million input tokens and $10 per million output, holding through August 31 before stepping up to $3 and $15. Anthropic says it runs close to Opus 4.8 at about a third of the cost, and the coverage read it as an agent price war opening. Less covered: Sonnet 5 ships with a new tokenizer that maps the same input to roughly 1.0 to 1.35 times more tokens, and Anthropic set the intro price specifically to make the switch, in its words, roughly cost-neutral. A per-token price that fell while tokens-per-task rose means your real number is cost per finished task, not the sticker on the pricing page. If you resell agentic workflows, model the new tokenizer against your real traffic before you celebrate the cut. If you buy, evaluate on cost per completed task run through your own workload end to end, because that is the only figure a tokenizer change can't quietly move.",
+    tldr: "On June 30 Anthropic shipped Claude Sonnet 5, its most agentic mid-tier model, at an introductory $2 per million input tokens and $10 per million output, holding through August 31 before stepping up to $3 and $15. Anthropic says it runs close to Opus 4.8 at about a third of the cost, and the coverage read it as an agent price war opening. Less covered: Sonnet 5 ships with a new tokenizer that maps the same input to roughly 1.0 to 1.35 times more tokens, and Anthropic set the intro price specifically to make the switch, in its words, roughly cost-neutral. A per-token price that fell while tokens-per-task rose means your real number is cost per finished task, not the sticker on the pricing page. If you resell agentic workflows, model the new tokenizer against your real traffic before you celebrate the cut. If you buy, evaluate on cost per completed task run through your own workload end to end, because that is the only figure a tokenizer change can't move.",
     content: (
       <div className="prose-content">
         <p>
@@ -24,7 +24,7 @@ export const post: Post = {
         </p>
         <h2>Why this bites during a price war</h2>
         <p>
-          It matters more because everyone is now shopping agents on price. When vendors compete on dollars per million tokens, the comparison only holds if a token means the same thing across models, and it doesn&apos;t. Each lab tokenizes differently, and now Anthropic has changed its own mid-stream. A buyer comparing Sonnet 5&apos;s $2 to another model&apos;s $2.50 on the spec sheet can pick the option that costs more per finished task and never see it, because the cheaper-looking model quietly needs more tokens to do the same work. The pricing page stopped being a fair scoreboard.
+          It matters more because everyone is now shopping agents on price. When vendors compete on dollars per million tokens, the comparison only holds if a token means the same thing across models, and it doesn&apos;t. Each lab tokenizes differently, and now Anthropic has changed its own mid-stream. A buyer comparing Sonnet 5&apos;s $2 to another model&apos;s $2.50 on the spec sheet can pick the option that costs more per finished task and never see it, because the cheaper-looking model needs more tokens to do the same work. The pricing page stopped being a fair scoreboard.
         </p>
         <h2>If you sell or buy AI on tokens</h2>
         <p>
