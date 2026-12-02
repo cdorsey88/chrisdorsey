@@ -2,6 +2,8 @@
 """
 voice-lint.py — flag AI-writing "tells" in a draft before you publish.
 
+v10.2 (Dec 2, 2026): self-similarity check skips a post's own logged closer (6 false "Repeated
+    ending" flags).
 v10.1 (Dec 2, 2026): decode &apos;/&#39;/&quot; in to_prose (43 posts were invisible to
     contraction-dependent checks).
 v10 (Dec 1, 2026): Fable 5.1 semicolon density (Arena.ai/The Decoder), Wikipedia
@@ -875,7 +877,10 @@ def lint(raw, label):
             with open(CLOSERS_LOG, encoding="utf-8") as f:
                 prior = [l.strip() for l in f if l.strip()]
         for p in prior:
-            if jaccard(cw, [w.lower() for w in words(p)]) > 0.4:
+            pw = [w.lower() for w in words(p)]
+            if pw == cw:
+                continue   # v10.2: the log holds this post's own closer (--remember); not a repeat
+            if jaccard(cw, pw) > 0.4:
                 soft.append(f'  Repeated ending: your closer echoes a past post\'s closer:\n        "{p[:120]}"')
                 break
 
