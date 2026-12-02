@@ -21,7 +21,10 @@ export const post: Post = {
         <h2>What the 95% number bought</h2>
         <p>
           The statistic driving this is MIT&apos;s NANDA finding that about{" "}
-          <a href="https://www.techcrunch.com/2026/07/02/microsoft-launches-its-own-ai-deployment-company-with-2-5-billion-commitment/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">95% of enterprise generative-AI pilots</a> show no measurable impact on profit or loss. Most coverage read Frontier Company as Microsoft&apos;s answer to that failure rate, a squad for stalled projects. True, and it undersells what happened. Microsoft put a price on the gap between a working demo and a working business process, staffed it with 6,000 people, and stood it up as a standalone company. When the biggest platform on the market decides the durable revenue sits in deployment rather than in the model, that is a data point about where the whole industry&apos;s margin is heading. I&apos;ve made the argument here before that{" "}
+          <a href="https://www.techcrunch.com/2026/07/02/microsoft-launches-its-own-ai-deployment-company-with-2-5-billion-commitment/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">95% of enterprise generative-AI pilots</a> show no measurable impact on profit or loss. Most coverage read Frontier Company as Microsoft&apos;s answer to that failure rate, a squad for stalled projects. True, and it undersells what happened. Microsoft put a price on the gap between a working demo and a working business process, staffed it with 6,000 people, and stood it up as a standalone company.
+        </p>
+        <p>
+          When the biggest platform on the market decides the durable revenue sits in deployment rather than in the model, that is a data point about where the whole industry&apos;s margin is heading. I&apos;ve made the argument here before that{" "}
           <Link href="/writing/ai-ipo-race-model-was-never-the-moat" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">the model was never the moat</Link>. This is the most expensive vote yet for that thesis, and it came from the company with the most to lose if it were wrong.
         </p>
         <h2>Look at who Microsoft is now competing with</h2>

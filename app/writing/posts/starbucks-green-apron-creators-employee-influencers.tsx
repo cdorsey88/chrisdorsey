@@ -29,7 +29,10 @@ export const post: Post = {
         </p>
         <h2>The reasons it took this long aren&apos;t flattering, but they&apos;re real</h2>
         <p>
-          The lateness wasn&apos;t simple corporate slowness. Paying employees to post sets off a chain of problems most brands would rather not touch. The first is wage-and-hour law: if a barista makes a video, when exactly is that work? Content created off the clock can turn into compensable time, overtime exposure attached, the moment an employer directs it with briefs and pays for it, and legal departments have spent years saying no to precisely that. The second is the FTC. An employee endorsing their employer has a material connection they&apos;re required to disclose, and the brand, not only the creator, is{" "}
+          The lateness wasn&apos;t simple corporate slowness. Paying employees to post sets off a chain of problems most brands would rather not touch. The first is wage-and-hour law: if a barista makes a video, when exactly is that work? Content created off the clock can turn into compensable time, overtime exposure attached, the moment an employer directs it with briefs and pays for it, and legal departments have spent years saying no to precisely that.
+        </p>
+        <p>
+          The second is the FTC. An employee endorsing their employer has a material connection they&apos;re required to disclose, and the brand, not only the creator, is{" "}
           <a href="https://www.americanemployers.org/news/2026-06-10-ftc-updates-guidelines-on-influencer-marketing-disclosures-3" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">liable when they don&apos;t</a>; the agency has been explicit that a company can be penalized for failing to train or supervise the creators it engages, at more than fifty thousand dollars a violation. Spread that across a few thousand baristas posting every day and the exposure compounds quickly.
         </p>
         <p>
@@ -50,7 +53,10 @@ export const post: Post = {
           The labor question is going to get loud, especially at Starbucks, where the union fight has been running for years. If posting becomes part of the job, it becomes something to bargain over: who&apos;s required to do it, who gets the paid briefs, what the revenue split is, whether the hours count. Pay some baristas to create and not others and you&apos;ve drawn a new hierarchy inside a workforce already organizing over pay. That&apos;s not an argument against the program. It&apos;s a reason to expect it to collide with everything else happening in the stores.
         </p>
         <p>
-          Your instinct is right on both counts: the move is smart, and Starbucks should have made it a long time ago. Copying Starbucks is the wrong lesson for anyone running a brand. The cheapest, most trusted distribution you have is the people already wearing your logo, and the reason you left it on the table is a stack of legal and organizational problems that are finally solvable. Get your wage-and-hour and disclosure answers from counsel before the first brief goes out, decide in advance what happens to the audience when the employee leaves, and accept that the content only keeps working if you let it stay theirs. Starbucks is paying for something its baristas were giving away, which sounds like a bargain until you remember the audience came with the barista, not the brand. Whoever you put on camera, you&apos;re renting their reach for exactly as long as they choose to stay.
+          Your instinct is right on both counts: the move is smart, and Starbucks should have made it a long time ago. Copying Starbucks is the wrong lesson for anyone running a brand. The cheapest, most trusted distribution you have is the people already wearing your logo, and the reason you left it on the table is a stack of legal and organizational problems that are finally solvable.
+        </p>
+        <p>
+          Get your wage-and-hour and disclosure answers from counsel before the first brief goes out, decide in advance what happens to the audience when the employee leaves, and accept that the content only keeps working if you let it stay theirs. Starbucks is paying for something its baristas were giving away, which sounds like a bargain until you remember the audience came with the barista, not the brand. Whoever you put on camera, you&apos;re renting their reach for exactly as long as they choose to stay.
         </p>
       </div>
     ),

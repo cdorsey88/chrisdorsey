@@ -70,7 +70,10 @@ export const post: Post = {
           <a href="https://newsletter.partnerinsight.io/p/one-chart-shows-cloud-marketplaces" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Forrester pegs the procurement time savings at 60%</a>. And the convenience carries a cost that won&apos;t show up for a
           few quarters. A commit was never free money. Your company promised a cloud provider a set
           amount of spend, in exchange for better pricing, based on a forecast somebody made years
-          ago. Once that promise is signed, the pressure runs one direction: use it all. So when two
+          ago. Once that promise is signed, the pressure runs one direction: use it all.
+        </p>
+        <p>
+          So when two
           tools are on the table and only one can be paid for out of the commitment, the lesser tool
           can win without anyone arguing for it. Nobody says &ldquo;let&apos;s buy the worse
           one&rdquo; in a meeting. They say &ldquo;this one counts against the cloud spend we

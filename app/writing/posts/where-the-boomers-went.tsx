@@ -32,7 +32,10 @@ export const post: Post = {
           feels like flipping through cable channels except the bill is gone. Some people in the
           business call it cord-relocating, which is an ugly word for a simple thing. Same lean-back
           habit, same comfort with ads, piped in over the internet instead of a coax cable. The
-          behavior didn&apos;t change. The delivery did. And it isn&apos;t a niche move. Pluto, The
+          behavior didn&apos;t change. The delivery did.
+        </p>
+        <p>
+          And it isn&apos;t a niche move. Pluto, The
           Roku Channel and Tubi{" "}
           <a href="https://www.nielsen.com/news-center/2025/streaming-reaches-historic-tv-milestone-eclipses-combined-broadcast-and-cable-viewing-for-first-time/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">combined for 5.7% of all TV viewing in May 2025</a>, more
           than any single broadcast network that month, and Nielsen&apos;s upfront data shows{" "}

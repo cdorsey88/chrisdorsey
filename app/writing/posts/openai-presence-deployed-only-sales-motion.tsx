@@ -34,7 +34,10 @@ export const post: Post = {
         <p>
           Read the use-case list past customer support: outbound sales development, procurement, IT, HR. Outbound sales development is a category with dozens of funded startups, most of them selling self-serve or lightly assisted, most of them{" "}
           <Link href="/writing/ai-sdr-boom-revolving-door-churn" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">wrestling with first-year churn</Link>{" "}
-          because the tools demo on activity and get judged on outcomes. Now the model vendor underneath many of them walks into the same buying committee with embedded engineers, a stay-and-tune Codex loop, and a 75% deflection number earned on its own phone line as the demo. A self-serve agent pitch against that is a rough Tuesday. The counter is the one generalists always leave open: depth in a workflow OpenAI won&rsquo;t staff, data it can&rsquo;t reach, and an outcome you own end to end. But the bar for &ldquo;we&rsquo;re a product, you figure out the rollout&rdquo; just moved.
+          because the tools demo on activity and get judged on outcomes.
+        </p>
+        <p>
+          Now the model vendor underneath many of them walks into the same buying committee with embedded engineers, a stay-and-tune Codex loop, and a 75% deflection number earned on its own phone line as the demo. A self-serve agent pitch against that is a rough Tuesday. The counter is the one generalists always leave open: depth in a workflow OpenAI won&rsquo;t staff, data it can&rsquo;t reach, and an outcome you own end to end. But the bar for &ldquo;we&rsquo;re a product, you figure out the rollout&rdquo; just moved.
         </p>
         <h2>The revenue gets made after the install</h2>
         <p>

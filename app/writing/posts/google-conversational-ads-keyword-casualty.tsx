@@ -24,7 +24,10 @@ export const post: Post = {
         </p>
         <h2>What a conversational placement breaks</h2>
         <p>
-          Three things the keyword model gave you go soft when the ad lives inside an answer. Targeting: you bid on intent expressed as words, but a model infers intent from a whole exchange, so you&apos;re bidding on its read of the conversation, not on a phrase you chose. Control: you knew where your ad sat and what it sat next to, and inside a generated answer the placement and the surrounding context get decided by the model turn by turn. And measurement: the clean line from keyword to click to conversion was the bedrock of search attribution, and a recommendation surfaced mid-conversation, maybe acted on three turns later, doesn&apos;t leave that trail. The pitch is ads that feel more helpful and contextual. The cost is that the levers you used to pull now sit inside a system you don&apos;t see.
+          Three things the keyword model gave you go soft when the ad lives inside an answer. Targeting: you bid on intent expressed as words, but a model infers intent from a whole exchange, so you&apos;re bidding on its read of the conversation, not on a phrase you chose. Control: you knew where your ad sat and what it sat next to, and inside a generated answer the placement and the surrounding context get decided by the model turn by turn.
+        </p>
+        <p>
+          And measurement: the clean line from keyword to click to conversion was the bedrock of search attribution, and a recommendation surfaced mid-conversation, maybe acted on three turns later, doesn&apos;t leave that trail. The pitch is ads that feel more helpful and contextual. The cost is that the levers you used to pull now sit inside a system you don&apos;t see.
         </p>
         <h2>If you buy media</h2>
         <p>
