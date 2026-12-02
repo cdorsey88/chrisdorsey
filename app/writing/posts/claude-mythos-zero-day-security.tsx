@@ -7,12 +7,11 @@ export const post: Post = {
     readTime: "8 min",
     tag: "Security",
     color: "from-rose-600 to-orange-500",
-    tldr: "Anthropic's unreleased Mythos model autonomously discovered a 17-year-old FreeBSD RCE that human red teams missed for two decades. It wasn't trained on vulnerability research — the capability is emergent. The pen-test market, the bug bounty model, and the entire security buying motion are about to change inside 12 months.",
+    tldr: "Anthropic's unreleased Mythos model autonomously discovered a 17-year-old FreeBSD RCE that human red teams missed for two decades. It wasn't trained on vulnerability research: the capability is emergent. The pen-test market, the bug bounty model, and the entire security buying motion are about to change inside 12 months.",
     content: (
       <div className="prose-content">
         <p>
-          A few weeks ago, Anthropic gave a small group of partners &mdash; Amazon, Apple, Cisco, Microsoft, CrowdStrike
-          &mdash; early access to an unreleased model called Mythos. The program is called Glasswing. The technical
+          A few weeks ago, Anthropic gave a small group of partners, Amazon, Apple, Cisco, Microsoft, CrowdStrike, early access to an unreleased model called Mythos. The program is called Glasswing. The technical
           writeup is sparse, the marketing is sparser still, and the part that should be on every security leader&apos;s
           desk this week is this:
         </p>
@@ -33,7 +32,7 @@ export const post: Post = {
           a side effect of the model being better at general reasoning over large codebases.
         </p>
         <p>
-          That distinction sounds academic. It isn&apos;t. Trained capabilities can be governed &mdash; you can decide
+          That distinction sounds academic. It isn&apos;t. Trained capabilities can be governed: you can decide
           not to ship the model with the vulnerability-research dataset attached. Emergent capabilities don&apos;t
           behave that way. They show up because the underlying reasoning got better. The only way to stop them is to
           make the model worse at everything else, which nobody is going to do.
@@ -57,7 +56,7 @@ export const post: Post = {
           The bottleneck is gone.
         </p>
         <p>
-          What replaces it is continuous autonomous assessment &mdash; a model running against your codebase 24/7,
+          What replaces it is continuous autonomous assessment: a model running against your codebase 24/7,
           finding issues faster than your humans can patch them. The product category that wins is &ldquo;continuous
           AI-driven security with managed remediation,&rdquo; not &ldquo;pen-test as a service.&rdquo; The vendors that
           end up owning that category are unlikely to be the names currently on your AOR. Anthropic, Google, OpenAI,
@@ -94,7 +93,7 @@ export const post: Post = {
         <h2>The controversial part</h2>
         <p>
           Bug bounty programs as currently structured are finished. They paid researchers for human-rate work. An
-          attacker with a frontier model can do that work faster and cheaper than your bounty program pays &mdash; and
+          attacker with a frontier model can do that work faster and cheaper than your bounty program pays, and
           adversaries don&apos;t disclose responsibly. The programs that survive will look very different: paying for
           novel attack classes, complex chained exploits, and adversarial AI behavior, not &ldquo;I found an XSS in
           your login flow.&rdquo;
@@ -103,7 +102,7 @@ export const post: Post = {
           The pen-test firms that survive are going to look different too. The ones that thrive will be the ones who
           saw clearly in the first half of 2026 that their job changed from &ldquo;find bugs&rdquo; to &ldquo;interpret
           what the AI found and decide what humans need to do about it.&rdquo; Different product. Different headcount
-          mix. Different pricing. Most legacy firms will not make this transition because they cannot &mdash; their
+          mix. Different pricing. Most legacy firms will not make this transition because they cannot: their
           business model is incompatible with the new economics. My over-under: three big-name security firms acquired
           or restructured by the end of 2027.
         </p>

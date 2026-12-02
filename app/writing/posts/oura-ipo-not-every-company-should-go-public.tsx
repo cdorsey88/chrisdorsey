@@ -7,7 +7,7 @@ export const post: Post = {
     readTime: "7 min",
     tag: "Business",
     color: "from-amber-600 to-orange-500",
-    tldr: "Oura confidentially filed its S-1 yesterday — 5.5M rings sold at an $11B valuation in a category it invented. The real test comes after the IPO: public-market gravity reshapes how a hardware company operates. Fitbit is the cautionary case study, and Google relaunched the Fitbit Air this month as a direct competitor.",
+    tldr: "Oura confidentially filed its S-1 yesterday: 5.5M rings sold at an $11B valuation in a category it invented. The real test comes after the IPO: public-market gravity reshapes how a hardware company operates. Fitbit is the cautionary case study, and Google relaunched the Fitbit Air this month as a direct competitor.",
     content: (
       <div className="prose-content">
         <p>
@@ -27,7 +27,7 @@ export const post: Post = {
           Public markets don&apos;t have a vocabulary for &ldquo;this company is the right size.&rdquo; They have one mode: bigger than last quarter, forever. That works for ad networks, cloud, or anything with near-infinite demand expansion. It is brutal if you sell a $349 piece of hardware that goes on one finger and lasts several years.
         </p>
         <p>
-          Oura roughly doubled rings sold in the last twelve months &mdash;{" "}
+          Oura roughly doubled rings sold in the last twelve months,{" "}
           <a href="https://techcrunch.com/2026/05/22/smart-ring-maker-oura-files-to-go-public/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">2.5M to 5.5M</a>. That&apos;s the kind of curve you can sell to public investors. The problem is what happens in year three, four, five, when the curve flattens because the people who want a sleep-tracking ring have bought one. The TAM is real but it isn&apos;t infinite, and the replacement cycle isn&apos;t an iPhone replacement cycle.
         </p>
         <p>
@@ -50,17 +50,17 @@ export const post: Post = {
         <p>
           We have the case study, and it&apos;s not even a historical one. Fitbit{" "}
           <a href="https://money.cnn.com/2015/06/17/investing/fitbit-ipo/index.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">IPO&apos;d in June 2015 at a $4.1B valuation</a>,{" "}
-          <a href="https://www.businessofapps.com/data/fitbit-statistics/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">peaked at a $9.7B market cap that same summer</a>, then spent four years getting eaten &mdash; by Apple from the top, by cheap Chinese hardware from the bottom, and by its own attempts to chase smartwatch growth it was never going to win. Google{" "}
+          <a href="https://www.businessofapps.com/data/fitbit-statistics/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">peaked at a $9.7B market cap that same summer</a>, then spent four years getting eaten, by Apple from the top, by cheap Chinese hardware from the bottom, and by its own attempts to chase smartwatch growth it was never going to win. Google{" "}
           <a href="https://techcrunch.com/2021/01/14/googles-fitbit-acquisition-is-official/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">bought what was left for $2.1B in 2021</a>. The brand became a ghost.
         </p>
         <p>
           Two weeks ago, Google{" "}
-          <a href="https://blog.google/products-and-platforms/devices/fitbit/fitbit-air/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">launched the &ldquo;Fitbit Air&rdquo;</a> &mdash; a $99.99 screenless health tracker{" "}
+          <a href="https://blog.google/products-and-platforms/devices/fitbit/fitbit-air/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">launched the &ldquo;Fitbit Air&rdquo;</a>, a $99.99 screenless health tracker{" "}
           <a href="https://techcrunch.com/2026/05/07/google-unveils-whoop-like-screenless-fitbit-air/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">explicitly designed to compete with Whoop and Oura</a>, bundled with a $9.99/month Google Health Premium subscription. The Fitbit app is being{" "}
           <a href="https://thepixelcase.com/blogs/news/google-fitbit-air-review-complete-guide-the-99-screenless-tracker-that-changes-everything-2026" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">retired entirely and rebranded as Google Health</a>. The Fitbit <em>brand</em>{" "}is a ghost, but the Fitbit <em>acquisition</em>{" "}is now Google&apos;s wedge against Oura specifically.
         </p>
         <p>
-          The Fitbit failure wasn&apos;t &ldquo;wearables don&apos;t work.&rdquo; Wearables work fine &mdash; Apple sells tens of millions of Apple Watches. The failure was that a focused hardware company with a great single-purpose product got forced into a fight it couldn&apos;t win, by the gravitational pull of public-market expectations. By the time Google bought it, Fitbit was{" "}
+          The Fitbit failure wasn&apos;t &ldquo;wearables don&apos;t work.&rdquo; Wearables work fine: Apple sells tens of millions of Apple Watches. The failure was that a focused hardware company with a great single-purpose product got forced into a fight it couldn&apos;t win, by the gravitational pull of public-market expectations. By the time Google bought it, Fitbit was{" "}
           <a href="https://www.macrotrends.net/stocks/delisted/FIT/fitbit/market-cap" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">worth less than a fifth of its peak</a>.
         </p>
         <p>
@@ -90,7 +90,7 @@ export const post: Post = {
         <h2>The companies that didn&apos;t, and what they got for it</h2>
         <p>
           <a href="https://en.wikipedia.org/wiki/Mailchimp" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Mailchimp turned down acquisition offers for twenty years</a>{" "}as a bootstrapped company before selling to{" "}
-          <a href="https://investors.intuit.com/news-events/press-releases/detail/162/intuit-to-acquire-mailchimp" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Intuit in 2021 for $12 billion in cash and stock</a> &mdash; on their own terms, at their own valuation, with no quarterly earnings call pressure shaping the decade leading up to it. Basecamp/37signals has been making the same argument out loud for twenty years. Valve has built one of the most profitable software companies on earth without ever filing a single quarterly earnings report.
+          <a href="https://investors.intuit.com/news-events/press-releases/detail/162/intuit-to-acquire-mailchimp" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Intuit in 2021 for $12 billion in cash and stock</a>, on their own terms, at their own valuation, with no quarterly earnings call pressure shaping the decade leading up to it. Basecamp/37signals has been making the same argument out loud for twenty years. Valve has built one of the most profitable software companies on earth without ever filing a single quarterly earnings report.
         </p>
         <p>
           Patagonia did something more extreme. In 2022,{" "}
@@ -106,10 +106,10 @@ export const post: Post = {
           </p>
         </div>
         <p>
-          The pattern: companies that resisted the IPO gravity well got to keep being the thing their customers fell in love with. The ones that didn&apos;t &mdash; Fitbit, GoPro, Peloton, Beyond Meat &mdash; became cautionary tales for the next cohort.
+          The pattern: companies that resisted the IPO gravity well got to keep being the thing their customers fell in love with. The ones that didn&apos;t, Fitbit, GoPro, Peloton, Beyond Meat, became cautionary tales for the next cohort.
         </p>
         <p>
-          I&apos;d add: the public companies that <em>did</em>{" "}go public and held it together &mdash; Apple, Costco, Netflix &mdash; almost all had two things in common. A founder who never lost control of the board, and a product category big enough to absorb a decade of growth pressure without forcing the company to become something it wasn&apos;t. Oura has neither.
+          I&apos;d add: the public companies that <em>did</em>{" "}go public and held it together, Apple, Costco, Netflix, almost all had two things in common. A founder who never lost control of the board, and a product category big enough to absorb a decade of growth pressure without forcing the company to become something it wasn&apos;t. Oura has neither.
         </p>
 
         <h2>What I&apos;d want to see, if I were them</h2>
@@ -136,16 +136,16 @@ export const post: Post = {
         <p>
           <strong>One: women&apos;s health becomes the moat.</strong> Oura already{" "}
           <a href="https://techcrunch.com/2026/02/24/oura-launches-a-proprietary-ai-model-focused-on-womens-health/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">launched a proprietary AI model for women&apos;s health</a>{" "}earlier this year, and they&apos;re{" "}
-          <a href="https://techcrunch.com/2025/10/13/oura-is-winning-young-women-and-losing-gym-rats-and-its-fine-with-that/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">winning young women specifically</a>{" "}while losing the gym-bro segment. If that becomes a defensible category &mdash; cycle tracking, fertility, perimenopause, pregnancy &mdash; Apple and Google can&apos;t easily catch up because they don&apos;t have the form factor or the years of data. That&apos;s a genuine moat, and a much bigger TAM than &ldquo;sleep tracker.&rdquo;
+          <a href="https://techcrunch.com/2025/10/13/oura-is-winning-young-women-and-losing-gym-rats-and-its-fine-with-that/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">winning young women specifically</a>{" "}while losing the gym-bro segment. If that becomes a defensible category (cycle tracking, fertility, perimenopause, pregnancy) Apple and Google can&apos;t easily catch up because they don&apos;t have the form factor or the years of data. That&apos;s a genuine moat, and a much bigger TAM than &ldquo;sleep tracker.&rdquo;
         </p>
         <p>
-          <strong>Two: the medical device pivot works.</strong> If Oura gets FDA-cleared diagnostics into the ring &mdash; atrial fibrillation, sleep apnea, glucose, anything insurance will reimburse &mdash; the unit economics flip from consumer hardware to medical device. That&apos;s a different multiple, a different growth story, and a story public markets will pay for.
+          <strong>Two: the medical device pivot works.</strong> If Oura gets FDA-cleared diagnostics into the ring (atrial fibrillation, sleep apnea, glucose, anything insurance will reimburse) the unit economics flip from consumer hardware to medical device. That&apos;s a different multiple, a different growth story, and a story public markets will pay for.
         </p>
         <p>
           <strong>Three: founder control gets baked in.</strong> If the S-1, when it goes effective, includes a dual-class share structure that gives founders/leadership real control, most of what I wrote above gets weaker. Public-market pressure only works if the public market controls the votes.
         </p>
         <p>
-          I&apos;d put my own odds at maybe 30% on at least one of those playing out. That&apos;s enough to be cautious on Oura &mdash; not bearish, but worth watching closely.
+          I&apos;d put my own odds at maybe 30% on at least one of those playing out. That&apos;s enough to be cautious on Oura, not bearish, but worth watching closely.
         </p>
         <p>
           The Oura ring is one of the few pieces of hardware I&apos;ve owned that does exactly what it says it does, and nothing more. That is rare and it is valuable, and public markets are about to teach Oura that &ldquo;exactly enough&rdquo; is not an answer they accept.

@@ -2,7 +2,7 @@ import type { Post } from "./types";
 
 export const post: Post = {
     slug: "geo-new-seo",
-    title: "GEO is the new SEO — and most brands are already losing",
+    title: "GEO is the new SEO, and most brands are already losing",
     date: "Apr 28, 2026",
     readTime: "6 min",
     tag: "GEO",
@@ -17,7 +17,7 @@ export const post: Post = {
         <p>
           Two of the three vendors that appeared are not the category leaders by revenue or by brand recognition.
           They are not the ones spending the most on Google Ads or sponsoring the most conferences. But they are
-          the ones that LLMs have been trained to associate with credibility in that space — because of how they
+          the ones that LLMs have been trained to associate with credibility in that space, because of how they
           have structured their content, built their citation graph, and shown up in the sources that models learn from.
         </p>
         <p>
@@ -26,7 +26,7 @@ export const post: Post = {
 
         <h2>How LLMs decide what to surface</h2>
         <p>
-          The mistake most people make when they first encounter GEO is assuming it works like SEO — that you can
+          The mistake most people make when they first encounter GEO is assuming it works like SEO: that you can
           optimize a page title, stuff some keywords, and climb a ranking. It does not work like that.
         </p>
         <p>
@@ -37,7 +37,7 @@ export const post: Post = {
           third-party contexts.
         </p>
         <p>
-          This means the question is not &ldquo;how do I rank for this keyword&rdquo; — it is &ldquo;what does
+          This means the question has moved from &ldquo;how do I rank for this keyword&rdquo; to &ldquo;what does
           the model believe about my brand, and what is the evidence base for that belief?&rdquo;
         </p>
 
@@ -48,7 +48,7 @@ export const post: Post = {
         </p>
         <p>
           Cited presence: the model actively names your brand in a response and attributes a claim or capability
-          to you. This is the highest-value placement — it carries implicit endorsement. It comes from being
+          to you. This is the highest-value placement: it carries implicit endorsement. It comes from being
           referenced in high-authority sources the model trusts.
         </p>
         <p>
@@ -57,7 +57,7 @@ export const post: Post = {
           valuable for awareness and consideration.
         </p>
         <p>
-          Absent: the model answers the question without mentioning you at all, or — worse — describes your
+          Absent: the model answers the question without mentioning you at all, or, worse, describes your
           category and explicitly names your competitors. This is where most brands are today.
         </p>
 
@@ -74,11 +74,10 @@ export const post: Post = {
         <p>
           Third-party citation building. Models trust what authoritative sources say about you more than what you
           say about yourself. This means editorial coverage, analyst mentions, high-quality backlinks, and
-          presence in industry-specific repositories that models are trained to treat as credible. The content
-          strategy goal is not ranking — it is being cited.
+          presence in industry-specific repositories that models are trained to treat as credible. The content strategy goal is getting cited.
         </p>
         <p>
-          Specificity over volume. LLMs surface brands that are known for specific, concrete things — not brands
+          Specificity over volume. LLMs surface brands that are known for specific, concrete things, not brands
           with long lists of capabilities. &ldquo;Best project management tool for remote engineering
           teams&rdquo; returns different results than &ldquo;best project management tool.&rdquo; The brands
           that appear in the specific query are the ones that have published specific, high-quality content about

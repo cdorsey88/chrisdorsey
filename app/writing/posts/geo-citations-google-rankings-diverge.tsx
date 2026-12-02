@@ -16,14 +16,14 @@ export const post: Post = {
           <a href="https://ahrefs.com/blog/chatgpt-google-citations/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">around 28% of the pages ChatGPT cites most often don&apos;t rank organically on Google at all</a>. Two systems people use to find things, pulling from two increasingly different lists.
         </p>
         <p>
-          If you market a brand, that gap is your problem now. The SEO you already paid for &mdash; the rankings, the backlinks, the content calendar &mdash; was supposed to be the thing that got you discovered. A growing share of discovery now happens inside ChatGPT, Gemini, Perplexity, and Google&apos;s own AI Mode, and the page that wins the blue link isn&apos;t necessarily the source the model quotes back to your buyer. You can be winning search and losing the answer.
+          If you market a brand, that gap is your problem now. The SEO you already paid for (the rankings, the backlinks, the content calendar) was supposed to be the thing that got you discovered. A growing share of discovery now happens inside ChatGPT, Gemini, Perplexity, and Google&apos;s own AI Mode, and the page that wins the blue link isn&apos;t necessarily the source the model quotes back to your buyer. You can be winning search and losing the answer.
         </p>
         <p>
-          I&apos;ve spent the recent stretch of my career working on exactly this problem &mdash; getting brands surfaced inside AI answers rather than just search results &mdash; and what surprised me was how little the old playbook transferred. The instinct is to point your SEO team at it and assume the same work pays off in the new channel. Mostly it doesn&apos;t.
+          I&apos;ve spent the recent stretch of my career working on exactly this problem: getting brands surfaced inside AI answers rather than just search results, and what surprised me was how little the old playbook transferred. The instinct is to point your SEO team at it and assume the same work pays off in the new channel. Mostly it doesn&apos;t.
         </p>
         <h2>Why the two lists drifted apart</h2>
         <p>
-          A search engine ranks pages. A language model assembles an answer, and it reaches for sources that make that answer easy to write and safe to stand behind: clear definitions, content structured as direct answers, consistent mentions of your brand across places the model already trusts &mdash; Reddit threads, Wikipedia, review sites, trade coverage, established publications. Backlinks and keyword density, the currency of SEO, barely register. So a page engineered to rank can be invisible to the model, and a Reddit comment or a third-party roundup you don&apos;t even own can be the thing it quotes. The signals that win each system were never the same, and at the scale of millions of queries the two lists pull apart.
+          A search engine ranks pages. A language model assembles an answer, and it reaches for sources that make that answer easy to write and safe to stand behind: clear definitions, content structured as direct answers, consistent mentions of your brand across places the model already trusts: Reddit threads, Wikipedia, review sites, trade coverage, established publications. Backlinks and keyword density, the currency of SEO, barely register. So a page engineered to rank can be invisible to the model, and a Reddit comment or a third-party roundup you don&apos;t even own can be the thing it quotes. The signals that win each system were never the same, and at the scale of millions of queries the two lists pull apart.
         </p>
         <h2>The mistake is grading GEO on the SEO scoreboard</h2>
         <p>
@@ -32,7 +32,7 @@ export const post: Post = {
         </p>
         <h2>If you market a brand</h2>
         <p>
-          Stop asking where you rank and start asking whether the assistants cite you and recommend you for the queries that matter, and which sources they pull when they do. Run your real buying questions through ChatGPT, Gemini, and Perplexity, write down who gets named, and go find the pages those answers lean on. Often they&apos;re not yours &mdash; a comparison post, a Reddit thread, an analyst&apos;s roundup &mdash; and the work is getting your brand accurately represented in those places, not polishing a landing page the model never reads. Clean, answer-shaped content on your own site still matters. It&apos;s the floor, not the whole building.
+          Stop asking where you rank and start asking whether the assistants cite you and recommend you for the queries that matter, and which sources they pull when they do. Run your real buying questions through ChatGPT, Gemini, and Perplexity, write down who gets named, and go find the pages those answers lean on. Often they&apos;re not yours: a comparison post, a Reddit thread, an analyst&apos;s roundup, and the work is getting your brand accurately represented in those places, not polishing a landing page the model never reads. Clean, answer-shaped content on your own site still matters. It&apos;s the floor, not the whole building.
         </p>
         <h2>If you sell GEO tooling</h2>
         <p>

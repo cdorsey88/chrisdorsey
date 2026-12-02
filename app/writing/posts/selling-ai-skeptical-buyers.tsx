@@ -11,7 +11,7 @@ export const post: Post = {
     content: (
       <div className="prose-content">
         <p>
-          The enterprise buyer sitting across from you — or on the other side of your Zoom — has seen fifty AI
+          The enterprise buyer sitting across from you, or on the other side of your Zoom, has seen fifty AI
           demos in the past six months. They have heard &ldquo;it&apos;s like having a junior analyst on your team,&rdquo;
           &ldquo;it learns your workflow,&rdquo; and &ldquo;you&apos;ll save 40% of your time&rdquo; more times
           than they can count.
@@ -23,7 +23,7 @@ export const post: Post = {
           now they own the failure.
         </p>
         <p>
-          This is the room you are walking into. And it is a good room to be in — if you know what to
+          This is the room you are walking into. And it is a good room to be in, if you know what to
           do with it.
         </p>
 
@@ -34,8 +34,7 @@ export const post: Post = {
           more evidence.
         </p>
         <p>
-          This almost always backfires. When a buyer is skeptical, more evidence lands as more noise. They are
-          not evaluating your evidence — they are filtering for the catch. Every impressive stat triggers the
+          This almost always backfires. When a buyer is skeptical, more evidence lands as more noise. They are filtering your evidence for the catch. Every impressive stat triggers the
           internal question: &ldquo;Yes, but what&apos;s the part you&apos;re not telling me?&rdquo;
         </p>
         <p>
@@ -49,7 +48,7 @@ export const post: Post = {
           I call it proof of work, and it has three components.
         </p>
         <p>
-          Acknowledge the failure first — not your product&apos;s failure, the category&apos;s failure.
+          Acknowledge the failure first: not your product&apos;s failure, the category&apos;s failure.
           &ldquo;AI tools have massively overpromised in the past two years. The gap between what got demo&apos;d
           and what got delivered has been significant. I assume you&apos;ve experienced some version of
           that.&rdquo; This does two things: it signals that you understand their reality, and it separates you
@@ -57,13 +56,13 @@ export const post: Post = {
         </p>
         <p>
           Get specific about the failure mode. &ldquo;When you think about the AI tools that have underdelivered
-          for you — what was the gap? Was it that the output quality wasn&apos;t there? That the adoption never
+          for you: what was the gap? Was it that the output quality wasn&apos;t there? That the adoption never
           happened? That the ROI was real but impossible to attribute?&rdquo; Let them tell you exactly what went
           wrong. That answer tells you everything about what they need to hear from you.
         </p>
         <p>
           Match your story to their failure. If adoption was the problem, lead with implementation support and
-          change management — not product features. If output quality was the problem, get into a working session
+          change management, not product features. If output quality was the problem, get into a working session
           where they see real output against their actual use case, not a generic demo. If attribution was the
           problem, talk about measurement before you talk about the product.
         </p>
@@ -82,7 +81,7 @@ export const post: Post = {
           you have lost thirty days instead of six months.&rdquo;
         </p>
         <p>
-          Most buyers say yes to this — because it is a better deal for them, and because you are the only one
+          Most buyers say yes to this, because it is a better deal for them, and because you are the only one
           offering it.
         </p>
 
@@ -90,7 +89,7 @@ export const post: Post = {
         <p>
           Enterprise AI deals are slow. Slower than you think they should be, slower than the buyer thinks they
           should be, and slower than your forecast says they will be. Security reviews, procurement, legal,
-          IT integration, change management — each of these is a real gate, and treating them as obstacles
+          IT integration, change management. Each of these is a real gate, and treating them as obstacles
           rather than requirements is a mistake.
         </p>
         <p>
@@ -101,7 +100,7 @@ export const post: Post = {
         </p>
         <p>
           Skeptical buyers are not blocked buyers. They are buyers who have been burned and need a different
-          kind of evidence — evidence that you understand their situation, that you are not going to oversell
+          kind of evidence: evidence that you understand their situation, that you are not going to oversell
           them into another failure, and that you will still be there six months after the contract to make
           sure it works.
         </p>

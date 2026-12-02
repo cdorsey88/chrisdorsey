@@ -7,7 +7,7 @@ export const post: Post = {
     readTime: "9 min",
     tag: "Future of Ads",
     color: "from-emerald-500 to-cyan-500",
-    tldr: "OpenAI has opened ChatGPT ads to all U.S. advertisers. Build your organic GEO foundation before running a single paid placement — visibility without credibility converts poorly.",
+    tldr: "OpenAI has opened ChatGPT ads to all U.S. advertisers. Build your organic GEO foundation before running a single paid placement: visibility without credibility converts poorly.",
     content: (
       <div className="prose-content">
         <p>
@@ -29,13 +29,12 @@ export const post: Post = {
         </p>
         <p>
           The core difference is where in the purchase journey ChatGPT lives. Google Ads intercept a user who is
-          already searching — intent already formed, query already typed. ChatGPT sits earlier and later than that.
+          already searching: intent already formed, query already typed. ChatGPT sits earlier and later than that.
           It&apos;s where people go to think through decisions, compare options, understand categories, and increasingly,
           to get a direct recommendation instead of a list of links.
         </p>
         <p>
-          When a user asks ChatGPT &ldquo;what&apos;s the best project management tool for a 50-person team?&rdquo; — that is not
-          a search. That is a buying conversation. The answer that comes back carries the weight of a trusted
+          When a user asks ChatGPT &ldquo;what&apos;s the best project management tool for a 50-person team?&rdquo; is a buying conversation, not a search. The answer that comes back carries the weight of a trusted
           advisor, not a search result. Paid placement in that context is categorically different from a banner ad
           or even a sponsored link.
         </p>
@@ -48,26 +47,26 @@ export const post: Post = {
         <p>
           First: audit your organic presence before touching paid. Run your category queries in ChatGPT, Claude,
           Perplexity, and Gemini. See what comes back. If your brand isn&apos;t appearing organically in the answer
-          layer, paying for placement will help you show up — but without the surrounding context, the model has
+          layer, paying for placement will help you show up, but without the surrounding context, the model has
           nothing to reinforce. You&apos;ll get visibility without credibility, which converts poorly.
         </p>
         <p>
-          Second: treat GEO like the prerequisite it is. Generative Engine Optimization — structured data,
-          authoritative citations, schema markup, content written for how LLMs retrieve and synthesize — is now
+          Second: treat GEO like the prerequisite it is. Generative Engine Optimization (structured data,
+          authoritative citations, schema markup, content written for how LLMs retrieve and synthesize) is now
           table stakes before you run LLM advertising. The brands that will win paid placement in ChatGPT are the
           ones the model already trusts organically. This is not different from how Google Ads works at the quality
           score level. Organic authority amplifies paid.
         </p>
         <p>
           Third: start small, measure differently. Standard attribution models do not work here. ChatGPT ad
-          interactions are conversational — a user might click a sponsored result mid-conversation, bounce, and
+          interactions are conversational: a user might click a sponsored result mid-conversation, bounce, and
           return three days later through direct. Last-click attribution will undercount impact.
           Build for incrementality testing from day one or you will pull budget from something that is working.
         </p>
         <p>
           Fourth: think about format. Early reports from the enterprise pilot suggest that sponsor callouts
           appearing within conversational responses outperform traditional display-style placements. This should
-          surprise no one — the format that fits the container works better. Write ad copy that reads like a
+          surprise no one: the format that fits the container works better. Write ad copy that reads like a
           recommendation, not an ad.
         </p>
 
@@ -78,7 +77,7 @@ export const post: Post = {
         <p>
           Right now, the brands appearing in ChatGPT responses are there because of content quality, schema,
           citations, and genuine authority. The moment heavy paid penetration hits, smaller brands and independent
-          voices that built organic presence get crowded out — not because their content got worse, but because
+          voices that built organic presence get crowded out, not because their content got worse, but because
           their budgets can&apos;t compete. We have seen this movie before, on every platform that started as a meritocracy
           and became a media buy.
         </p>
