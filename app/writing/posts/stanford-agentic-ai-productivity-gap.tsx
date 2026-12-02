@@ -7,12 +7,12 @@ export const post: Post = {
     readTime: "8 min",
     tag: "Enterprise AI",
     color: "from-indigo-600 to-blue-500",
-    tldr: "Stanford's 2026 AI Index shows agentic AI delivering 71% median productivity gains where deployed, with only 20% of enterprises actually deploying it. 77% of failures trace to change management and data architecture, not the model. Hire a change management lead before you hire another AI engineer.",
+    tldr: "Stanford's 2026 AI Index shows agentic AI delivering 71% median productivity gains where deployed, with only 20% of enterprises deploying it. 77% of failures trace to change management and data architecture, not the model. Hire a change management lead before you hire another AI engineer.",
     content: (
       <div className="prose-content">
         <p>
           <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Stanford&apos;s 2026 AI Index Report</a>{" "}dropped, and most of the coverage has fixated on the wrong numbers.
-          Compute trends. Model evaluations. Country rankings. Useful, but not the story.
+          Compute trends, model evaluations, country rankings. Useful, but not the story.
         </p>
         <p>
           The story is two numbers on the same page, and the 51-point gap between them.
@@ -21,7 +21,7 @@ export const post: Post = {
           71%: median productivity gain reported by enterprises actively using agentic AI in production workflows.
         </p>
         <p>
-          20%: percentage of enterprises actually doing it.
+          20%: percentage of enterprises doing it.
         </p>
         <p>
           Eighty percent of the enterprises in the world are watching a 71% productivity advantage compound at their
@@ -29,7 +29,7 @@ export const post: Post = {
           is a management failure on a scale we haven&apos;t seen since the cloud transition.
         </p>
 
-        <h2>The 95% number nobody wants to look at honestly</h2>
+        <h2>The 95% number nobody wants to look at</h2>
         <p>
           The same Stanford report tracks another statistic that is already getting weaponized in board decks all over
           the country: 95% of companies that have deployed generative AI report little to no measurable ROI. Cue
@@ -39,8 +39,7 @@ export const post: Post = {
           Then Stanford adds the part everyone is leaving off the slide.
         </p>
         <p>
-          77% of those failures trace to change management and data architecture problems. Not the model. Not the
-          prompt. Not the vendor.
+          77% of those failures trace to change management and data architecture problems. Not the model, the prompt, or the vendor.
         </p>
         <p>
           The model worked. The org around it didn&apos;t.
@@ -69,13 +68,13 @@ export const post: Post = {
           line item on a McKinsey deck that should have been retired a decade ago. The data is clear: that role will do more
           for your AI strategy than your next model upgrade. You can have GPT-7 and Claude Opus 6 and
           whatever Gemini ships next sitting in your tech stack and still produce zero ROI, because nobody on the
-          business side has actually changed how the work gets done.
+          business side has changed how the work gets done.
         </p>
         <p>
           The second move is auditing your data architecture before you pilot another agent. The reason most agentic
           workflows fail is that the agent is trying to act on data that lives in 14 different systems with 14
           different schemas and zero shared identity. The model is fine. The data is broken. Fixing your data
-          architecture is unsexy, slow, expensive, and the precondition for any AI deployment that actually works.
+          architecture is unsexy, slow, expensive, and the precondition for any AI deployment that works.
         </p>
         <p>
           The third move is the one that gets the most pushback and is the most important. Put your agentic AI
@@ -115,7 +114,7 @@ export const post: Post = {
         <p>
           Pick one workflow &mdash; just one &mdash; where agentic AI could plausibly cover 80% of the steps. Staff it
           as an operational redesign, not as a technology pilot. Give a single accountable owner a budget, a 90-day
-          deadline, and the political cover to actually change how the work gets done. Then measure what changes.
+          deadline, and the political cover to change how the work gets done. Then measure what changes.
         </p>
         <p>
           Most companies will not do this. They will keep buying tools, hoping the next vendor&apos;s demo is the one

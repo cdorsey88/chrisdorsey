@@ -20,7 +20,7 @@ export const post: Post = {
         </p>
         <h2>Where each engine shops for sources</h2>
         <p>
-          AI Mode and Perplexity behave like readers of Google&rsquo;s rankings. When roughly 90% of what they cite already sits in the top 10, the SEO you&rsquo;ve been paying for since 2015 still buys you a seat in their answers. ChatGPT behaves like something else: seventy percent of its citations come from pages outside Google&rsquo;s top 10, and a meaningful share of its favorite pages hold no ranking for the query at all. Nobody outside OpenAI knows the retrieval recipe, and I won&rsquo;t pretend to. What the outside data shows is the output: ChatGPT&rsquo;s reading list and Google&rsquo;s rankings are mostly different pages.
+          AI Mode and Perplexity behave like readers of Google&rsquo;s rankings. When roughly 90% of what they cite already sits in the top 10, the SEO you&rsquo;ve been paying for since 2015 still buys you a seat in their answers. ChatGPT behaves like something else: seventy percent of its citations come from pages outside Google&rsquo;s top 10, and a large share of its favorite pages hold no ranking for the query at all. Nobody outside OpenAI knows the retrieval recipe, and I won&rsquo;t pretend to. What the outside data shows is the output: ChatGPT&rsquo;s reading list and Google&rsquo;s rankings are mostly different pages.
         </p>
         <h2>One line item, two different games</h2>
         <p>

@@ -20,14 +20,14 @@ export const post: Post = {
         </p>
         <h2>Three postures, and only one most brands can copy</h2>
         <p>
-          There are now three ways to play this. Amazon runs a walled garden: its own agent, its own app, its own data. The AI platforms want the opposite, to own the checkout and the customer relationship across every merchant that plugs in. Walmart split the difference, borrowing the platforms&apos; distribution without handing over the customer. Amazon&apos;s posture takes scale most retailers don&apos;t have. The platforms&apos; posture turns you into a commodity SKU in someone else&apos;s funnel. Walmart&apos;s is the one a brand can actually imitate: present everywhere the agents are, without giving up the data and the customer that make it a relationship.
+          There are now three ways to play this. Amazon runs a walled garden: its own agent, its own app, its own data. The AI platforms want the opposite, to own the checkout and the customer relationship across every merchant that plugs in. Walmart split the difference, borrowing the platforms&apos; distribution without handing over the customer. Amazon&apos;s posture takes scale most retailers don&apos;t have. The platforms&apos; posture turns you into a commodity SKU in someone else&apos;s funnel. Walmart&apos;s is the one a brand can imitate: present everywhere the agents are, without giving up the data and the customer that make it a relationship.
         </p>
         <p>
           That&apos;s the question every retailer now faces. When an agent stands between you and the shopper, who owns the customer? Rent that to the platform and you&apos;re one interchangeable option the agent ranks. Wall it off and you forfeit the reach. The move is to take the reach and keep the relationship.
         </p>
         <h2>If you sell</h2>
         <p>
-          Whatever you sell into this &mdash; retail media, commerce tooling, the brand&apos;s own roadmap &mdash; the pitch that lands answers the new question directly: after the agent, who holds the customer and the data? &ldquo;We connect you to the AI apps&rdquo; is the floor, not the differentiator. Be inside the AI apps, but keep the customer data, the identity, and the checkout on the brand&apos;s side, and in the pitch, say plainly where that data lives, because that&apos;s the question buyers will actually press on.
+          Whatever you sell into this &mdash; retail media, commerce tooling, the brand&apos;s own roadmap &mdash; the pitch that lands answers the new question directly: after the agent, who holds the customer and the data? &ldquo;We connect you to the AI apps&rdquo; is the floor, not the differentiator. Be inside the AI apps, but keep the customer data, the identity, and the checkout on the brand&apos;s side, and in the pitch, say plainly where that data lives, because that&apos;s the question buyers will press on.
         </p>
         <h2>If you buy</h2>
         <p>
@@ -35,7 +35,7 @@ export const post: Post = {
         </p>
         <h2>The line worth holding</h2>
         <p>
-          Walmart can dictate terms because it has the scale to be its own destination and the leverage to make OpenAI and Google take Sparky on Walmart&apos;s terms. Most brands have neither. So the move for everyone smaller is to decide now what you will never rent &mdash; customer identity, first-party data, the direct line to the buyer &mdash; and treat platform distribution as borrowed reach, not a home. The agents are coming to stand between you and your customer. Walmart just showed you can let them in without giving them the house.
+          Walmart can dictate terms because it has the scale to be its own destination and the clout to make OpenAI and Google take Sparky on Walmart&apos;s terms. Most brands have neither. So the move for everyone smaller is to decide now what you will never rent &mdash; customer identity, first-party data, the direct line to the buyer &mdash; and treat platform distribution as borrowed reach, not a home. The agents are coming to stand between you and your customer. Walmart just showed you can let them in without giving them the house.
         </p>
       </div>
     ),

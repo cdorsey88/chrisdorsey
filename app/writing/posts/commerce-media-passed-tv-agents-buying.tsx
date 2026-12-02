@@ -28,12 +28,12 @@ export const post: Post = {
           {" "}by moving campaign mechanics onto the platform side. Walmart&apos;s Marty &mdash; an agentic assistant for suppliers and advertisers &mdash; now handles onboarding, orders, and campaign management directly.
         </p>
         <p>
-          I&apos;ve lived the front edge of this. At Zeta I sold an AI customer-acquisition product into retail, e-commerce, and travel brands that didn&apos;t have a budget line for it yet. The hardest part was never the technology &mdash; it was convincing a brand to reallocate from a channel they understood to one they didn&apos;t. That objection is gone now. The budgets have moved. What hasn&apos;t caught up is the way most people in this ecosystem price their value, and that&apos;s the gap worth paying attention to.
+          I&apos;ve lived the front edge of this. At Zeta I sold an AI customer-acquisition product into retail, e-commerce, and travel brands that didn&apos;t have a budget line for it yet. The hardest part was never the technology &mdash; it was convincing a brand to reallocate from a channel they understood to one they didn&apos;t. That objection is gone now. The budgets have moved. What hasn&apos;t caught up is the way most people in this business price their value, and that&apos;s the gap worth paying attention to.
         </p>
 
         <h2>What the agents commoditize — and what they don&apos;t</h2>
         <p>
-          Be honest about what a platform-side agent is genuinely good at: bid management, budget pacing, keyword expansion, creative variant testing, the daily console babysitting that used to justify a retainer. If that&apos;s the core of what you or your team sells, the floor is dropping out, and it&apos;s dropping fast. Amazon and Walmart have every incentive to automate it &mdash; cheaper, faster execution on their own platform means more spend flows through them and the agency tax shrinks.
+          Be honest about what a platform-side agent is good at: bid management, budget pacing, keyword expansion, creative variant testing, the daily console babysitting that used to justify a retainer. If that&apos;s the core of what you or your team sells, the floor is dropping out, and it&apos;s dropping fast. Amazon and Walmart have every incentive to automate it &mdash; cheaper, faster execution on their own platform means more spend flows through them and the agency tax shrinks.
         </p>
         <p>
           Here&apos;s what the agent can&apos;t do, at least not yet. It can&apos;t tell a brand which retailers to bet on and which to abandon. It can&apos;t arbitrate the channel conflict between a CPG&apos;s shopper-marketing team and its brand team. It can&apos;t build a clean-room measurement story that ties Amazon spend to incremental sales the CFO will believe. And it has every reason <em>not</em> to give you honest cross-platform measurement &mdash; Amazon&apos;s agent will never tell you to move budget to Walmart. That last point is the whole game.
@@ -41,7 +41,7 @@ export const post: Post = {
 
         <h2>The seller&apos;s read</h2>
         <p>
-          If you sell into or around retail media, reprice your value this quarter. Stop charging for execution the platforms are giving away and start charging for the three things they structurally can&apos;t provide: independent strategy across competing retailers, first-party data and clean-room measurement the platforms have a conflict of interest in obscuring, and the human judgment to decide where a finite budget actually goes. The agencies that survive this shift will look less like campaign shops and more like independent advisors who happen to be fluent in the consoles.
+          If you sell into or around retail media, reprice your value this quarter. Stop charging for execution the platforms are giving away and start charging for the three things they can&apos;t provide: independent strategy across competing retailers, first-party data and clean-room measurement the platforms have a conflict of interest in obscuring, and the human judgment to decide where a finite budget goes. The agencies that survive this shift will look less like campaign shops and more like independent advisors who happen to be fluent in the consoles.
         </p>
         <p>
           And if you sell anything <em>else</em> &mdash; martech, measurement, CDPs, retail tech &mdash; the agentic shift is the opening. The $136B agentic-commerce market is{" "}
@@ -50,7 +50,7 @@ export const post: Post = {
 
         <h2>The takeaway</h2>
         <p>
-          Commerce media passing TV is the kind of milestone that makes the trade press for a day and then gets forgotten. The thing to actually do something about is the automation happening underneath it. The platforms are taking the keyboard. Your value isn&apos;t the keystrokes anymore &mdash; it&apos;s the judgment about where to point the machine, and the honesty the machine has a reason to withhold.
+          Commerce media passing TV is the kind of milestone that makes the trade press for a day and then gets forgotten. The thing to do something about is the automation happening underneath it. The platforms are taking the keyboard. Your value isn&apos;t the keystrokes anymore &mdash; it&apos;s the judgment about where to point the machine, and the honesty the machine has a reason to withhold.
         </p>
       </div>
     ),

@@ -33,7 +33,7 @@ export const post: Post = {
         </p>
         <h2>If you buy</h2>
         <p>
-          The flip side is a gift, and you should take it. The whole point of a deal like this is to hand you leverage you didn&apos;t have. Anywhere you&apos;re stuck with a vendor because moving is too expensive, the cost of moving is falling, and you can use that at the next renewal whether or not you ever actually leave. Ask your stickiest vendors what it would take to port off them today, and watch how they answer. The ones building real value will tell you and not flinch. The ones who&apos;ve been coasting on switching costs will get nervous, and that tells you where to push on price.
+          The flip side is a gift, and you should take it. The whole point of a deal like this is to hand you an advantage you didn&apos;t have. Anywhere you&apos;re stuck with a vendor because moving is too expensive, the cost of moving is falling, and you can use that at the next renewal whether or not you ever actually leave. Ask your stickiest vendors what it would take to port off them today, and watch how they answer. The ones building real value will tell you and not flinch. The ones who&apos;ve been coasting on switching costs will get nervous, and that tells you where to push on price.
         </p>
         <p>
           Qualcomm just demonstrated, at four billion dollars, that lock-in has a price and someone will pay it to set your customers free. The sellers who sleep fine are the ones whose customers could leave tomorrow and choose not to. Build that, and the next acquisition aimed at prying open your category does nothing to your number.

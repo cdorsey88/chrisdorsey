@@ -35,7 +35,7 @@ export const post: Post = {
           Now sit on the buyer&rsquo;s side of the table. m3ter ingests usage telemetry in near real time, and it now lives inside the same platform that runs the vendor&rsquo;s pipeline, account plans and renewal alerts. The account team selling to you can watch your consumption curve the way a trader watches a position. If your ramp flattened in March, they knew in March, possibly before your own finance team did, because your finance team sees the invoice and they see the telemetry behind it.
         </p>
         <p>
-          Outcome-based pricing sharpens this further. If the vendor bills on results, the vendor instruments the results, and whoever runs the instruments frames the conversation. None of this is sinister; it&rsquo;s just leverage, and leverage flows to the side with better data. For two decades that was occasionally the buyer, armed with a spreadsheet of shelfware seats. Consumption billing hands the information advantage back to the vendor, permanently, unless you do something about it.
+          Outcome-based pricing sharpens this further. If the vendor bills on results, the vendor instruments the results, and whoever runs the instruments frames the conversation. None of this is sinister; it&rsquo;s just bargaining power, and bargaining power flows to the side with better data. For two decades that was occasionally the buyer, armed with a spreadsheet of shelfware seats. Consumption billing hands the information advantage back to the vendor, permanently, unless you do something about it.
         </p>
         <h2>Bring your own numbers</h2>
         <p>

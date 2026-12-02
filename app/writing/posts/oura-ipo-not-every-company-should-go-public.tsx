@@ -24,7 +24,7 @@ export const post: Post = {
 
         <h2>The growth math that breaks good companies</h2>
         <p>
-          Public markets don&apos;t have a vocabulary for &ldquo;this company is the right size.&rdquo; They have one mode: bigger than last quarter, forever. That works for ad networks, cloud, or anything with effectively infinite demand expansion. It is brutal if you sell a $349 piece of hardware that goes on one finger and lasts several years.
+          Public markets don&apos;t have a vocabulary for &ldquo;this company is the right size.&rdquo; They have one mode: bigger than last quarter, forever. That works for ad networks, cloud, or anything with near-infinite demand expansion. It is brutal if you sell a $349 piece of hardware that goes on one finger and lasts several years.
         </p>
         <p>
           Oura roughly doubled rings sold in the last twelve months &mdash;{" "}
@@ -37,7 +37,7 @@ export const post: Post = {
           <strong>First.</strong> The subscription gets squeezed harder. Price increases, features paywalled that weren&apos;t before, members nudged into longer commitments.
         </p>
         <p>
-          <strong>Second.</strong> The product expands into adjacencies it has no business expanding into. Watches. Patches. Scales. Something with a screen.
+          <strong>Second.</strong> The product expands into adjacencies it has no business expanding into. Watches, patches, scales. Something with a screen.
         </p>
         <p>
           <strong>Third.</strong> The brand starts feeling like the brand of a company trying to grow instead of the brand of a company that knows what it is.
@@ -68,7 +68,7 @@ export const post: Post = {
           <a href="https://techcrunch.com/2026/03/10/whoop-launches-a-new-blood-test-focused-on-womens-health/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Whoop just launched a women&apos;s health blood test</a>. Google&apos;s $100 Fitbit Air just hit the market. The competitive floor is rising at the exact moment Oura is about to take on quarterly disclosure obligations that tell every one of those competitors exactly where the soft spots are.
         </p>
 
-        <h2>What &ldquo;going public&rdquo; actually buys you, and who it&apos;s for</h2>
+        <h2>What &ldquo;going public&rdquo; buys you, and who it&apos;s for</h2>
         <p>
           The pitch for an IPO is liquidity, prestige, and capital. Be honest about each.
         </p>
@@ -123,7 +123,7 @@ export const post: Post = {
           <li>A clear statement of what &ldquo;winning&rdquo; looks like at $5B revenue that does not require entering three new categories.</li>
         </ul>
         <p>
-          Will any of this happen? Probably not. The bankers won&apos;t let it. The institutional investors won&apos;t price it. The pre-IPO investors who funded the Series E at $11B need a story bigger than &ldquo;we stay in our lane and compound.&rdquo;
+          Will any of this happen? Probably not, because the bankers won&apos;t let it. The institutional investors won&apos;t price it. The pre-IPO investors who funded the Series E at $11B need a story bigger than &ldquo;we stay in our lane and compound.&rdquo;
         </p>
         <p>
           So the more likely outcome is the Fitbit one, on a slightly longer timeline. Two strong years post-IPO. A growth scare in year three. An adjacency play in year four that doesn&apos;t work. An acquisition rumor in year five. The ring stays on the shelves. The company that made it stops existing in any meaningful sense.
@@ -139,10 +139,10 @@ export const post: Post = {
           <a href="https://techcrunch.com/2025/10/13/oura-is-winning-young-women-and-losing-gym-rats-and-its-fine-with-that/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">winning young women specifically</a>{" "}while losing the gym-bro segment. If that becomes a defensible category &mdash; cycle tracking, fertility, perimenopause, pregnancy &mdash; Apple and Google can&apos;t easily catch up because they don&apos;t have the form factor or the years of data. That&apos;s a genuine moat, and a much bigger TAM than &ldquo;sleep tracker.&rdquo;
         </p>
         <p>
-          <strong>Two: the medical device pivot works.</strong> If Oura gets FDA-cleared diagnostics into the ring &mdash; atrial fibrillation, sleep apnea, glucose, anything insurance will reimburse &mdash; the unit economics flip from consumer hardware to medical device. That&apos;s a different multiple, a different growth story, and a story public markets will actually pay for.
+          <strong>Two: the medical device pivot works.</strong> If Oura gets FDA-cleared diagnostics into the ring &mdash; atrial fibrillation, sleep apnea, glucose, anything insurance will reimburse &mdash; the unit economics flip from consumer hardware to medical device. That&apos;s a different multiple, a different growth story, and a story public markets will pay for.
         </p>
         <p>
-          <strong>Three: founder control gets baked in.</strong> If the S-1, when it goes effective, includes a dual-class share structure that gives founders/leadership real control, most of what I wrote above gets weaker. Public-market pressure only works if the public market actually controls the votes.
+          <strong>Three: founder control gets baked in.</strong> If the S-1, when it goes effective, includes a dual-class share structure that gives founders/leadership real control, most of what I wrote above gets weaker. Public-market pressure only works if the public market controls the votes.
         </p>
         <p>
           I&apos;d put my own odds at maybe 30% on at least one of those playing out. That&apos;s enough to be cautious on Oura &mdash; not bearish, but worth watching closely.

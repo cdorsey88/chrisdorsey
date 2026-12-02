@@ -19,7 +19,7 @@ export const post: Post = {
         </p>
         <h2>The job that dies is always the mechanic</h2>
         <p>
-          Same casualty every time. The role that gets automated is the one paid to run a manual process a machine can now run: the hand-placed media buy, the list built by hand, the campaign trafficked by hand, the report pulled by hand. Broadcast rewarded the person who owned the relationships and the rate card. Digital automated the trafficking. Social rewarded whoever could work the platforms, programmatic automated the buying, data automated the targeting. Each wave ate the executional layer under the one before it. If your value was doing the thing quickly and correctly, the machine eventually did it more quickly and more correctly, and your leverage left with it.
+          Same casualty every time. The role that gets automated is the one paid to run a manual process a machine can now run: the hand-placed media buy, the list built by hand, the campaign trafficked by hand, the report pulled by hand. Broadcast rewarded the person who owned the relationships and the rate card. Digital automated the trafficking. Social rewarded whoever could work the platforms, programmatic automated the buying, data automated the targeting. Each wave ate the executional layer under the one before it. If your value was doing the thing quickly and correctly, the machine eventually did it more quickly and more correctly, and your edge left with it.
         </p>
         <h2>The one that survives sold it before it had a name</h2>
         <p>

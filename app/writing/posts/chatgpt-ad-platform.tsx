@@ -25,7 +25,7 @@ export const post: Post = {
         <h2>Why this matters more than the headlines suggest</h2>
         <p>
           Every major ad story gets covered the same way: platform launches ads, brands rejoice or panic, the cycle
-          continues. But this one is structurally different, and most of the coverage is missing the point.
+          continues. But this one is different, and most of the coverage is missing the point.
         </p>
         <p>
           The core difference is where in the purchase journey ChatGPT lives. Google Ads intercept a user who is
@@ -42,7 +42,7 @@ export const post: Post = {
 
         <h2>The 90-day playbook</h2>
         <p>
-          Here is what I would actually do right now if I were running marketing or media strategy for an enterprise
+          Here is what I would do right now if I were running marketing or media strategy for an enterprise
           brand:
         </p>
         <p>
@@ -61,9 +61,8 @@ export const post: Post = {
         <p>
           Third: start small, measure differently. Standard attribution models do not work here. ChatGPT ad
           interactions are conversational — a user might click a sponsored result mid-conversation, bounce, and
-          return three days later through direct. Last-click attribution will undercount impact significantly.
-          Build for incrementality testing from day one or you will pull budget from something that is actually
-          working.
+          return three days later through direct. Last-click attribution will undercount impact.
+          Build for incrementality testing from day one or you will pull budget from something that is working.
         </p>
         <p>
           Fourth: think about format. Early reports from the enterprise pilot suggest that sponsor callouts
@@ -90,7 +89,7 @@ export const post: Post = {
         </p>
         <p>
           Build the organic foundation now. Run the paid experiments. Measure differently than you ever have before.
-          The next 90 days are genuinely important.
+          The next 90 days are important.
         </p>
       </div>
     ),

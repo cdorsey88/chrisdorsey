@@ -18,8 +18,7 @@ export const post: Post = {
           Two of the three vendors that appeared are not the category leaders by revenue or by brand recognition.
           They are not the ones spending the most on Google Ads or sponsoring the most conferences. But they are
           the ones that LLMs have been trained to associate with credibility in that space — because of how they
-          have structured their content, built their citation graph, and shown up in the sources that models
-          actually learn from.
+          have structured their content, built their citation graph, and shown up in the sources that models learn from.
         </p>
         <p>
           That is Generative Engine Optimization. And most marketing teams have not started.
@@ -62,7 +61,7 @@ export const post: Post = {
           category and explicitly names your competitors. This is where most brands are today.
         </p>
 
-        <h2>What you can actually do</h2>
+        <h2>What you can do</h2>
         <p>
           Three things that move the needle faster than almost anything else:
         </p>
@@ -90,7 +89,7 @@ export const post: Post = {
         <p>
           SEO took a decade to mature into a discipline that most marketing teams staffed for and budgeted around.
           GEO is moving faster because the adoption of AI-powered search is moving faster. The brands building
-          presence in the answer layer right now are establishing positions that will be significantly harder
+          presence in the answer layer right now are establishing positions that will be harder
           to displace in 18 months.
         </p>
         <p>

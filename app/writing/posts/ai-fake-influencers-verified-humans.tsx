@@ -22,7 +22,7 @@ export const post: Post = {
         </p>
         <h2>Programmatic already ran this experiment</h2>
         <p>
-          I sold ad tech through the bot-traffic years. In the mid-2010s programmatic was the fast, cheap, exploding channel, and a meaningful share of its &ldquo;audience&rdquo; turned out to be servers in a data center clicking on one another; the Methbot operation alone was estimated to be stealing $3 to $5 million a day at its peak. Advertisers did not abandon the channel. They demanded referees, and an entire verification industry got built to sell proof that a human saw the ad. Moat went to Oracle for a reported $850 million. IAS and DoubleVerify went public.
+          I sold ad tech through the bot-traffic years. In the mid-2010s programmatic was the fast, cheap, exploding channel, and a large share of its &ldquo;audience&rdquo; turned out to be servers in a data center clicking on one another; the Methbot operation alone was estimated to be stealing $3 to $5 million a day at its peak. Advertisers did not abandon the channel. They demanded referees, and an entire verification industry got built to sell proof that a human saw the ad. Moat went to Oracle for a reported $850 million. IAS and DoubleVerify went public.
         </p>
         <p>
           The fraud has now moved one seat over. Bot traffic faked the audience; this wave fakes the endorser. And the closed loop that makes TikTok Shop attractive to brands makes the problem heavier, because a synthetic influencer isn&rsquo;t skimming an impression fee, it is selling product with a checkout attached. When the ad completes the sale, fake advertising stops being a media-quality problem and becomes a product-safety problem, with an FDA recall to prove it.

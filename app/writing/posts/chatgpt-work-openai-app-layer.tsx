@@ -23,7 +23,7 @@ export const post: Post = {
         </p>
         <p>
           When the IPO filings landed in June, I wrote about{" "}
-          <Link href="/writing/ai-ipo-race-model-was-never-the-moat" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Benedict Evans&rsquo;s argument that models trend toward commodity and the money moves to whoever owns the workflow</Link>. The labs read the same memo everyone else did. ChatGPT Work is OpenAI acting on it, against its own ecosystem.
+          <Link href="/writing/ai-ipo-race-model-was-never-the-moat" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Benedict Evans&rsquo;s argument that models trend toward commodity and the money moves to whoever owns the workflow</Link>. The labs read the same memo everyone else did. ChatGPT Work is OpenAI acting on it, against its own partners.
         </p>
         <h2>When the agent owns the screen, the seat loses its argument</h2>
         <p>

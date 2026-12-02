@@ -28,7 +28,7 @@ export const post: Post = {
           I have been selling AI products since before most people knew what an LLM was. I have watched three distinct
           waves of enterprise AI adoption. The first was &ldquo;let&apos;s explore.&rdquo; The second was
           &ldquo;let&apos;s pilot.&rdquo; The third — which is where we are right now — is &ldquo;let&apos;s run this
-          in production.&rdquo; And the third wave changes everything about what sales leadership actually means.
+          in production.&rdquo; And the third wave changes everything about what sales leadership means.
         </p>
 
         <h2>What just changed</h2>
@@ -38,19 +38,18 @@ export const post: Post = {
           multi-step workflow autonomously.
         </p>
         <p>
-          For the last two years, the enterprise AI story was mostly the first kind. AI that drafts your outreach.
-          AI that summarizes a call. AI that suggests next steps. These are legitimately useful, and I use them every
-          day. But they are still fundamentally about making a human faster at something a human was already doing.
+          For the last two years, the enterprise AI story was mostly the first kind. AI that drafts your outreach, summarizes a call, and suggests next steps. These are legitimately useful, and I use them every
+          day. But they are still about making a human faster at something a human was already doing.
         </p>
         <p>
           What Anthropic and Salesforce are shipping now is the second kind. Agents that watch a portfolio of deals
           in real time, identify the ones that have gone quiet, pull Gong transcripts and email threading data to
-          understand why, update the CRM accordingly, and flag the rep when human judgment is actually required. The
+          understand why, update the CRM accordingly, and flag the rep when human judgment is required. The
           human is still in the loop — but the loop is much bigger. The agent handles the 80 percent that was just
-          process; the human handles the 20 percent that actually requires relationship intelligence.
+          process; the human handles the 20 percent that requires relationship intelligence.
         </p>
         <p>
-          That is a fundamentally different operating model for a sales team.
+          That is a different operating model for a sales team.
         </p>
 
         <h2>What this means for how you manage</h2>
@@ -74,7 +73,7 @@ export const post: Post = {
           years. If an agent can run 1,000+ qualified touches a day at a cost per contact an order of magnitude lower
           than a human rep, the SDR motion looks different. Not gone — but different. The humans who thrive are the
           ones who can manage agents, interpret what the agent is surfacing, and engage at the moments where
-          relationship credibility actually matters.
+          relationship credibility matters.
         </p>
         <p>
           This is not science fiction. Anthropic is running it at Goldman Sachs right now.
@@ -100,8 +99,7 @@ export const post: Post = {
         <p>
           The concrete takeaway: pick one sales workflow this week — just one — where the output is predictable and
           the judgment required is low. Map the steps. Then ask whether an agent could run those steps with a human
-          reviewing the exceptions. Qualification outreach. Competitive battlecard research. Deal hygiene
-          notifications. If the answer is yes, you have just found your pilot. Start there, measure what changes,
+          reviewing the exceptions. Qualification outreach, competitive battlecard research, deal hygiene notifications. If the answer is yes, you have just found your pilot. Start there, measure what changes,
           and build from that foundation.
         </p>
         <p>

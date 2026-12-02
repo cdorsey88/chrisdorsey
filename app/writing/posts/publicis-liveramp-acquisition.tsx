@@ -24,7 +24,7 @@ export const post: Post = {
           wrong. It&apos;s just incomplete. The second-order effect here is much bigger than the deal itself.
         </p>
 
-        <h2>What Publicis actually bought</h2>
+        <h2>What Publicis bought</h2>
         <p>
           LiveRamp is not a CDP, and it is not really a &ldquo;data collaboration platform&rdquo; in the way the press
           release wants you to read it. What Publicis paid $2.2B for is the connectivity layer between data owners and
@@ -48,11 +48,10 @@ export const post: Post = {
           The Trade Desk&apos;s identity strategy for the last four years has been Unified ID 2.0 &mdash; the open-source
           alternative to walled-garden identity. UID2 was supposed to be the neutral standard for the open web. RampID
           was the named competitor. The pitch to brands was: choose UID2 if you want neutrality, RampID if you&apos;re
-          already inside the LiveRamp ecosystem.
+          already inside the LiveRamp stack.
         </p>
         <p>
-          As of yesterday, RampID is a Publicis-owned asset. Every brand running media through Publicis is now
-          structurally incentivized to favor RampID over UID2. That is not a neutral identity standard anymore. That
+          As of yesterday, RampID is a Publicis-owned asset. Every brand running media through Publicis now has a built-in reason to favor RampID over UID2. That is not a neutral identity standard anymore. That
           is an agency holdco&apos;s proprietary identity graph wearing the costume of an open standard.
         </p>
         <p>
@@ -62,7 +61,7 @@ export const post: Post = {
 
         <h2>What brands should do this week</h2>
         <p>
-          If you have meaningful media spend running through LiveRamp &mdash; and statistically you almost certainly
+          If you have real media spend running through LiveRamp &mdash; and statistically you almost certainly
           do &mdash; three things to put in motion this week:
         </p>
         <p>
@@ -98,7 +97,7 @@ export const post: Post = {
           If you are a brand, your job this quarter is to figure out what that means for your media plan. If you are a
           vendor selling into adtech, your job is to figure out which side of the consolidation you are on. And if you
           are The Trade Desk, your job is to come up with a much better answer to the question every CMO is about to
-          ask: is UID2 actually independent anymore? Because the entire pitch deck got rewritten Tuesday morning,
+          ask: is UID2 still independent anymore? Because the entire pitch deck got rewritten Tuesday morning,
           whether you wanted it to or not.
         </p>
       </div>

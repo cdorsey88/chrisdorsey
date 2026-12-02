@@ -15,7 +15,7 @@ export const post: Post = {
           <a href="https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Claude Sonnet 5</a> on June 30, calling it the most agentic Sonnet it has built, and priced it to move: an introductory $2 per million input tokens and $10 per million output, holding through August 31 before it steps up to $3 and $15. Anthropic says it runs close to Opus 4.8 at roughly a third of the cost, and the framing everywhere was the obvious one. The cost of running agents just dropped, and a price war is starting. Then you read the pricing note, and the discount gets more complicated.
         </p>
         <p>
-          I&apos;ve carried a bag for usage-priced software, and the pattern is always the same. The number that closes the deal is the per-unit price on the slide. The number that decides whether the customer renews is what they actually spent to get a job done. Those two drift apart the moment the unit changes definition, and that is exactly what happened here.
+          I&apos;ve carried a bag for usage-priced software, and the pattern is always the same. The number that closes the deal is the per-unit price on the slide. The number that decides whether the customer renews is what they spent to get a job done. Those two drift apart the moment the unit changes definition, and that is exactly what happened here.
         </p>
         <h2>The sticker fell. The unit didn&apos;t hold still.</h2>
         <p>
@@ -28,10 +28,10 @@ export const post: Post = {
         </p>
         <h2>If you sell or buy AI on tokens</h2>
         <p>
-          For anyone reselling agentic workflows, this is a margin question you should answer before your customer does. If you quoted a client based on old token math, run the new tokenizer against your real traffic before you celebrate the cut, because your cost of goods may not have moved the way the announcement implies. For anyone buying, add one line to your evaluation: cost per completed task on your own workload, measured through each model end to end, not list price per token. Take a representative job, the document your team actually processes, the agent loop you actually run, and read the bill at the bottom. That is the only number that survives a tokenizer change.
+          For anyone reselling agentic workflows, this is a margin question you should answer before your customer does. If you quoted a client based on old token math, run the new tokenizer against your real traffic before you celebrate the cut, because your cost of goods may not have moved the way the announcement implies. For anyone buying, add one line to your evaluation: cost per completed task on your own workload, measured through each model end to end, not list price per token. Take a representative job, the document your team processes, the agent loop you run, and read the bill at the bottom. That is the only number that survives a tokenizer change.
         </p>
         <p>
-          None of this makes Sonnet 5 a bad deal. For plenty of workloads it&apos;s a real cut, and cheaper capable agents are good for everyone building on them. The point is narrower, and it&apos;s about how you count. Model vendors will compete loudly on per-token price all year, and the unit under that price is theirs to redefine. Keep your own meter running on cost per outcome, or you&apos;ll re-quote your customers off a discount your invoice never delivered.
+          None of this makes Sonnet 5 a bad deal. For plenty of workloads it&apos;s a real cut, and cheaper capable agents are good for everyone building on them. The point is narrower, and it&apos;s about how you count. Model vendors will compete loudly on per-token price all year, and the unit under that price is theirs to change. Keep your own meter running on cost per outcome, or you&apos;ll re-quote your customers off a discount your invoice never delivered.
         </p>
       </div>
     ),

@@ -23,7 +23,7 @@ export const post: Post = {
           now they own the failure.
         </p>
         <p>
-          This is the room you are walking into. And it is actually a good room to be in — if you know what to
+          This is the room you are walking into. And it is a good room to be in — if you know what to
           do with it.
         </p>
 
@@ -39,12 +39,12 @@ export const post: Post = {
           internal question: &ldquo;Yes, but what&apos;s the part you&apos;re not telling me?&rdquo;
         </p>
         <p>
-          The move that actually works is to stop selling and start diagnosing. Get curious about the specific
+          The move that works is to stop selling and start diagnosing. Get curious about the specific
           failure that created the skepticism. The conversation shifts from &ldquo;let me show you what we can do&rdquo;
           to &ldquo;tell me about the thing that didn&apos;t work last time.&rdquo;
         </p>
 
-        <h2>The framework I actually use</h2>
+        <h2>The framework I use</h2>
         <p>
           I call it proof of work, and it has three components.
         </p>

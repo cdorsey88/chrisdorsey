@@ -45,7 +45,7 @@ export const post: Post = {
           The other half of People Inc.&rsquo;s answer is a mix shift, and it&rsquo;s the part that costs an organization the most to execute. Non-session revenue grew 16%, from $108 million to $125 million, and went from 39% of digital revenue to 43%. Vogel attributed the growth to Apple News licensing including AI partnerships, social programs, events, and D/Cipher, the company&rsquo;s contextual targeting product.
         </p>
         <p>
-          Look at that list as a seller rather than as a reader. Licensing deals, AI content partnerships, event sponsorships, custom social programs. Not one of those clears through an auction. Every one is a named-account, multi-meeting, custom-scoped negotiation with a longer cycle, a bespoke deliverable, and a different buyer than the one holding the programmatic budget. Quinn described packaging session and non-session inventory together across web, social and events, which is an integrated-program sale, the kind agencies staff with strategists.
+          Look at that list as a seller rather than as a reader. Licensing deals, AI content partnerships, event sponsorships, custom social programs. Not one of those clears through an auction. Every one is a named-account, multi-meeting, custom-scoped negotiation with a longer cycle, a custom deliverable, and a different buyer than the one holding the programmatic budget. Quinn described packaging session and non-session inventory together across web, social and events, which is an integrated-program sale, the kind agencies staff with strategists.
         </p>
         <p>
           You cannot get there by retraining the team you have on a Tuesday. It means different hires, a different comp plan, a different pipeline review, and eighteen to twenty-four months of pain while the new motion learns to forecast. People Inc. has been building this since well before the AI story broke, which is the actual reason the quarter looks the way it does. The publishers starting this rebuild now are starting it while the traffic is already gone, and they will be selling integrated programs with a sales org that only knows how to sell impressions.
@@ -59,7 +59,7 @@ export const post: Post = {
         </p>
         <h2>Split volume from rate before your next planning cycle</h2>
         <p>
-          If you sell media, go find out whether your flat revenue line is flat because volume held or because rate covered a volume loss. Those two situations look identical on a dashboard and require completely different plans. One means you&rsquo;re fine. The other means you have a pricing runway of unknown length and should be spending it building whatever your version of non-session revenue is.
+          If you sell media, go find out whether your flat revenue line is flat because volume held or because rate covered a volume loss. Those two situations look identical on a dashboard and require different plans. One means you&rsquo;re fine. The other means you have a pricing runway of unknown length and should be spending it building whatever your version of non-session revenue is.
         </p>
         <p>
           If you buy media, expect premium editorial CPMs to keep climbing while the impressions available keep shrinking, and start asking sellers what happened to their sessions before you accept the new rate. You may be paying a scarcity premium to reach a smaller number of the same people.

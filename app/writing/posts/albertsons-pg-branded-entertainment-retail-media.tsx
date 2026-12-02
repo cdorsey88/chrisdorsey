@@ -23,7 +23,7 @@ export const post: Post = {
         </p>
         <h2>What&apos;s different is the receipt</h2>
         <p>
-          The thing Albertsons brings that a network or a studio never could is knowing what the audience bought afterward. It owns the loyalty data and the stores, so it can tie who watched to what landed in their basket the next week. Albertsons says households that engage with this kind of content spend meaningfully more than the average shopper; whatever the precise lift, the point is that it can be measured against real sales rather than estimated against a brand-lift survey. Retail media grew up as a lower-funnel business &mdash; sponsored search on the site, a placement scored to the basket. Producing a scripted series is a move up the funnel into brand-building, carrying the one thing brand-building always lacked: a credible line to the purchase.
+          The thing Albertsons brings that a network or a studio never could is knowing what the audience bought afterward. It owns the loyalty data and the stores, so it can tie who watched to what landed in their basket the next week. Albertsons says households that engage with this kind of content spend more than the average shopper; whatever the precise lift, the point is that it can be measured against real sales rather than estimated against a brand-lift survey. Retail media grew up as a lower-funnel business &mdash; sponsored search on the site, a placement scored to the basket. Producing a scripted series is a move up the funnel into brand-building, carrying the one thing brand-building always lacked: a credible line to the purchase.
         </p>
         <h2>The catch is the same closed loop, one floor up</h2>
         <p>

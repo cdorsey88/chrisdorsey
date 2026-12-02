@@ -11,21 +11,20 @@ export const post: Post = {
     content: (
       <div className="prose-content">
         <p>
-          The story writes itself. AI arrived. Companies started laying people off. Therefore AI caused the layoffs.
+          The story writes itself: AI arrived, and companies started laying people off. Therefore AI caused the layoffs.
           It is a clean narrative, it fits on a headline, and it is largely wrong.
         </p>
         <p>
           I have been selling AI products for three years. I have been in rooms with enterprise buyers who are
           simultaneously cutting headcount and buying AI software. And I can tell you that the causality is more
-          complicated than the coverage suggests — and that understanding the real story matters enormously for
+          complicated than the coverage suggests — and that understanding the real story matters for
           how you think about your own career and how you sell into this market.
         </p>
 
-        <h2>What the data actually says</h2>
+        <h2>What the data says</h2>
         <p>
           A <a href="https://www.federalreserve.gov/econres/notes/feds-notes/ai-adoption-and-firms-job-posting-behavior-20260327.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Federal Reserve study</a>{" "}covering more than one million firms found what the researchers called
-          &ldquo;precisely-estimated null effects&rdquo; for AI adoption on job postings. Not a small effect.
-          Not a mixed effect. Null. A 2025 NBER paper tracking 25,000 workers across 7,000 workplaces found zero
+          &ldquo;precisely-estimated null effects&rdquo; for AI adoption on job postings. Not a small or a mixed effect. Null. A 2025 NBER paper tracking 25,000 workers across 7,000 workplaces found zero
           statistically significant effect on earnings or hours worked after AI tool adoption.
         </p>
         <p>
@@ -36,17 +35,17 @@ export const post: Post = {
         <p>
           Here is what else the data shows: 59% of hiring managers in a recent survey admitted they cite AI
           in layoff messaging because it &ldquo;plays better with stakeholders than financial constraints.&rdquo;
-          AI is being used as a narrative device to explain decisions that were made for entirely different
+          AI is being used as a narrative device to explain decisions that were made for different
           reasons.
         </p>
 
-        <h2>What actually happened</h2>
+        <h2>What happened</h2>
         <p>
           Three things converged to create the hiring freeze of 2024-2026, and none of them are named GPT-4.
         </p>
         <p>
           Interest rates. The Fed raised rates seventeen times between 2022 and 2024. The cost of capital for
-          growth-stage companies went from effectively zero to 5–7%. Companies that had been hiring aggressively
+          growth-stage companies went from close to zero to 5–7%. Companies that had been hiring aggressively
           against cheap debt capital suddenly needed to show a path to profitability. The first place most
           companies cut when the cost of capital rises is headcount. This is not new — it happened in 2001, in
           2008, and it happened again.
@@ -92,7 +91,7 @@ export const post: Post = {
           The macro story in 2027 looks different from today. Rates are coming down. Section 174 is under
           political pressure. Post-pandemic normalization is largely complete. The companies that used the
           constraint period to build AI-powered workflows will come out on the other side with significant
-          productivity advantages. The ones that waited will be hiring back into a more competitive landscape.
+          productivity advantages. The ones that waited will be hiring back into a more competitive market.
         </p>
         <p>
           That is the conversation worth having with your buyers right now.

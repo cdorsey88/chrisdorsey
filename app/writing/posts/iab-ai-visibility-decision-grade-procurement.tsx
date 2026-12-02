@@ -25,7 +25,7 @@ export const post: Post = {
           IAB is candid about the limits, to its credit. The document says plainly that it &ldquo;does not rate measurement providers, prescribe tools, or build measurement systems.&rdquo; A provider certification program is described as a &ldquo;potential future&rdquo; thing, with no date attached anywhere I could find. So starting this week, any of the more than 20 companies selling AI visibility tools can put &ldquo;decision-grade&rdquo; on a slide, and the marketer holding that slide has no mechanism to disagree.
         </p>
         <p>
-          Two things can be true. Caroline Giegerich, IAB&rsquo;s VP of AI, told AdExchanger this deliberately isn&rsquo;t a standard, because a standard requires stability and the market is in a mass transition. She&rsquo;s right, and the document is better than what buyers had a week ago. It&rsquo;s also going to get used as a badge long before it can function as a bar. Both of those land on the same buyer.
+          Two things can be true. Caroline Giegerich, IAB&rsquo;s VP of AI, told AdExchanger this isn&rsquo;t a standard on purpose, because a standard requires stability and the market is in a mass transition. She&rsquo;s right, and the document is better than what buyers had a week ago. It&rsquo;s also going to get used as a badge long before it can function as a bar. Both of those land on the same buyer.
         </p>
         <h2>I&rsquo;ve seen guidance arrive before the audit before</h2>
         <p>
