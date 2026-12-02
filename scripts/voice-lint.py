@@ -2,6 +2,8 @@
 """
 voice-lint.py — flag AI-writing "tells" in a draft before you publish.
 
+v10.1 (Dec 2, 2026): decode &apos;/&#39;/&quot; in to_prose (43 posts were invisible to
+    contraction-dependent checks).
 v10 (Dec 1, 2026): Fable 5.1 semicolon density (Arena.ai/The Decoder), Wikipedia
     Nov 2026 revision (GPT-6 vocab, mid-2026 corrective framings, Title Case headers),
     CapX editor tells (need-reframe couplet, "on the one hand"), Forbes/GPT-6.2
@@ -671,7 +673,10 @@ def to_prose(raw):
         # JSX prose ("it&rsquo;s not" was invisible to the linter before this)
         for ent, ch in (("&rsquo;", "'"), ("&lsquo;", "'"), ("&ldquo;", '"'),
                         ("&rdquo;", '"'), ("&mdash;", "—"), ("&ndash;", "–"),
-                        ("&amp;", "&"), ("&nbsp;", " "), ("&hellip;", "…")):
+                        ("&amp;", "&"), ("&nbsp;", " "), ("&hellip;", "…"),
+                        # v10.1 (Dec 2, 2026): 43 posts use &apos;/&quot;; without this the
+                        # contraction check and every "it's not X" regex were blind to them.
+                        ("&apos;", "'"), ("&#39;", "'"), ("&quot;", '"')):
             s = s.replace(ent, ch)
         s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s) # md links -> text
         s = re.sub(r"[*_`#>]", "", s)                  # md emphasis/headers
