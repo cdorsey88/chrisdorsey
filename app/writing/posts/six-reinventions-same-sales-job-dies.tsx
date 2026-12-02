@@ -8,14 +8,14 @@ export const post: Post = {
     readTime: "7 min",
     tag: "Sales",
     color: "from-amber-600 to-orange-500",
-    tldr: "Broadcast to digital to social to programmatic to data to AI — I've carried a quota through all six shifts. Up close they look like six separate disruptions; they're the same one on repeat. Each wave automates the seller who runs a manual mechanic — the media buy, the campaign build, the list, the report — and pays more for the seller who can take a capability nobody understands yet, build the category in the buyer's head, and get a novel budget approved. The pattern predicts which sales jobs AI absorbs next: the executional ones. The safe ground is the ambiguous, trust-heavy, category-creating work, same as it's been every time. Point your career and your hiring there.",
+    tldr: "Broadcast to digital to social to programmatic to data to AI. I've carried a quota through all six shifts. Up close they look like six separate disruptions; they're the same one on repeat. Each wave automates the seller who runs a manual mechanic (the media buy, the campaign build, the list, the report) and pays more for the seller who can take a capability nobody understands yet, build the category in the buyer's head, and get a novel budget approved. The pattern predicts which sales jobs AI absorbs next: the executional ones. The safe ground is the ambiguous, trust-heavy, category-creating work, same as it's been every time. Point your career and your hiring there.",
     content: (
       <div className="prose-content">
         <p>
           I started selling when &ldquo;digital&rdquo; was the scary word, the thing agency people said in meetings to sound ahead of it right before it ran them over. Since then the ground under the job has moved six times: broadcast to digital to social to programmatic to data to AI. Every one of those waves arrived with a chorus of smart people announcing the salesperson was finished. Every one of them was half right. A specific kind of seller was finished each time, and a different kind woke up more valuable. After the sixth round you stop counting six disruptions and start seeing one pattern.
         </p>
         <p>
-          When programmatic hit display, the media seller who had built a career on knowing the manual buy &mdash; who to call at which publisher, how to hand-negotiate a placement over lunch &mdash; watched the machine do in milliseconds the thing that made them worth their number. That seller didn&apos;t get more efficient. They got replaced, because the value they sold was the mechanic, and the mechanic got automated.
+          When programmatic hit display, the media seller who had built a career on knowing the manual buy (who to call at which publisher, how to hand-negotiate a placement over lunch) watched the machine do in milliseconds the thing that made them worth their number. That seller didn&apos;t get more efficient. They got replaced, because the value they sold was the mechanic, and the mechanic got automated.
         </p>
         <h2>The job that dies is always the mechanic</h2>
         <p>
@@ -33,7 +33,7 @@ export const post: Post = {
         </p>
         <h2>This time the mechanic sits higher up</h2>
         <p>
-          I&apos;m not going to pretend this wave is a carbon copy. Two things can be true. The pattern holds, and AI climbs the skill ladder faster and higher than programmatic did &mdash; it doesn&apos;t just run the buy, it drafts the pitch, models the account, writes the first version of the strategy. The mechanic it&apos;s automating this time sits well above the one programmatic took. That should make anyone whose value is &ldquo;I produce competent sales output&rdquo; nervous, because competent output is getting cheap. But the top of the ladder, a person getting a room full of skeptical stakeholders to commit real money to something unproven, is still the last rung to automate, because it was never a skill you could write down. It is a relationship someone chooses to extend to you.
+          I&apos;m not going to pretend this wave is a carbon copy. Two things can be true. The pattern holds, and AI climbs the skill ladder faster and higher than programmatic did: it doesn&apos;t just run the buy, it drafts the pitch, models the account, writes the first version of the strategy. The mechanic it&apos;s automating this time sits well above the one programmatic took. That should make anyone whose value is &ldquo;I produce competent sales output&rdquo; nervous, because competent output is getting cheap. But the top of the ladder, a person getting a room full of skeptical stakeholders to commit real money to something unproven, is still the last rung to automate, because it was never a skill you could write down. It is a relationship someone chooses to extend to you.
         </p>
         <h2>Where to stand</h2>
         <p>

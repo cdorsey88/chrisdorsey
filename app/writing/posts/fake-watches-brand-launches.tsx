@@ -2,12 +2,12 @@ import type { Post } from "./types";
 
 export const post: Post = {
     slug: "fake-watches-brand-launches",
-    title: "The fake watches were better — and that should terrify every brand",
+    title: "The fake watches were better, and that should terrify every brand",
     date: "May 20, 2026",
     readTime: "5 min",
     tag: "Brands",
     color: "from-violet-600 to-purple-500",
-    tldr: "AI-generated renders of the Swatch x AP collab circulated for weeks before the real product dropped — and the internet preferred the imagined version. The white space between tease and reveal isn't yours anymore. Brands that figure out how to make that a feature instead of a bug will define the next decade of launches.",
+    tldr: "AI-generated renders of the Swatch x AP collab circulated for weeks before the real product dropped, and the internet preferred the imagined version. The white space between tease and reveal isn't yours anymore. Brands that figure out how to make that a feature instead of a bug will define the next decade of launches.",
     content: (
       <div className="prose-content">
         <p>
@@ -15,7 +15,7 @@ export const post: Post = {
           <a href="https://thelandingpad.substack.com/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">The Landing Pad</a>{" "}
           that I haven&apos;t stopped thinking about. The short version: Swatch and Audemars Piguet teased
           a collab. Before the actual reveal, the internet generated and shared fifty AI versions of what it should
-          be &mdash; colorful Royal Oaks in every Pantone shade you can imagine. When the real product dropped (a
+          be: colorful Royal Oaks in every Pantone shade you can imagine. When the real product dropped (a
           pocket watch), people were deflated. The imagined version had already won.
         </p>
         <p>
@@ -57,7 +57,7 @@ export const post: Post = {
         </p>
         <p>
           I think he&apos;s right, and I think the brands that figure this out first are going to look obvious in
-          retrospect &mdash; the same way the early creator-economy brands look obvious now. The ones that don&apos;t
+          retrospect, the same way the early creator-economy brands look obvious now. The ones that don&apos;t
           are going to spend the next five years correcting launches instead of running them.
         </p>
         <p>

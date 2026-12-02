@@ -17,14 +17,14 @@ export const post: Post = {
             OpenAI opening ChatGPT ads to every U.S. advertiser through self-serve
           </Link>{" "}
           and adding CPC bidding. That was the policy change. Today is the product: OpenAI launched the
-          actual Ads Manager UI inside ChatGPT, with the major holding companies &mdash; Dentsu, Omnicom,
-          Publicis, WPP &mdash; wired in alongside Adobe, Criteo, and StackAdapt. The revenue target is
+          actual Ads Manager UI inside ChatGPT, with the major holding companies (Dentsu, Omnicom,
+          Publicis, WPP) wired in alongside Adobe, Criteo, and StackAdapt. The revenue target is
           now $2.5B for the year and $100B annually by 2030.
         </p>
         <p>
           The May 6 piece argued the brand-side playbook: audit organic GEO before spending a dollar, treat
           GEO as the prerequisite to paid, build for incrementality. All still true. This post is for the
-          other side of the table &mdash; anyone running a sales org whose buyers are increasingly
+          other side of the table: anyone running a sales org whose buyers are increasingly
           researching inside ChatGPT.
         </p>
         <p>
@@ -34,8 +34,7 @@ export const post: Post = {
         <h2>1. The discovery question changes.</h2>
         <p>
           A prospect today already shows up partially educated by Google, LinkedIn, peer Slack groups, and
-          what their team has tried. By the end of 2026, add &ldquo;and whatever ChatGPT showed them&rdquo;
-          &mdash; except now some of that has been paid for. If a buyer arrives saying &ldquo;I&apos;ve heard
+          what their team has tried. By the end of 2026, add &ldquo;and whatever ChatGPT showed them&rdquo;, except now some of that has been paid for. If a buyer arrives saying &ldquo;I&apos;ve heard
           great things about [competitor],&rdquo; I want to know where. Add one discovery question this
           quarter: &ldquo;When you were researching this, what tools did you use?&rdquo; The answer is now
           diagnostic.
@@ -54,9 +53,9 @@ export const post: Post = {
         <h2>3. SDR pre-call research has to include the LLM check.</h2>
         <p>
           If your reps prep a call by reading the prospect&apos;s LinkedIn and last earnings report,
-          that&apos;s no longer sufficient. Five minutes inside ChatGPT &mdash; asking the model what it
+          that&apos;s no longer sufficient. Five minutes inside ChatGPT (asking the model what it
           knows about the prospect&apos;s company, stated initiatives, and what tools are typical in their
-          stack &mdash; surfaces what the prospect themselves was probably told this week. The buyer is
+          stack) surfaces what the prospect themselves was probably told this week. The buyer is
           taking advice from the same source your reps should be sanity-checking.
         </p>
 

@@ -7,12 +7,12 @@ export const post: Post = {
     readTime: "5 min",
     tag: "Future of Ads",
     color: "from-blue-600 to-cyan-500",
-    tldr: "OpenAI's Instant Checkout promised native in-chat buying across Walmart, Shopify, and Etsy, then converted about three times worse than Walmart.com. Walmart pulled out and embedded its own Sparky agent inside ChatGPT and Gemini instead — and conversion climbed back to roughly 70% of its site rate. Walmart takes the platforms' reach while keeping its data, identity, and checkout. Amazon stays a walled garden; the AI platforms want to own the transaction; Walmart found a third path. If you sell commerce or retail-media tech, your pitch now has to answer who owns the customer after the agent. If you buy media, the shelf is becoming the agent's shortlist, and a new gatekeeper is forming.",
+    tldr: "OpenAI's Instant Checkout promised native in-chat buying across Walmart, Shopify, and Etsy, then converted about three times worse than Walmart.com. Walmart pulled out and embedded its own Sparky agent inside ChatGPT and Gemini instead, and conversion climbed back to roughly 70% of its site rate. Walmart takes the platforms' reach while keeping its data, identity, and checkout. Amazon stays a walled garden; the AI platforms want to own the transaction; Walmart found a third path. If you sell commerce or retail-media tech, your pitch now has to answer who owns the customer after the agent. If you buy media, the shelf is becoming the agent's shortlist, and a new gatekeeper is forming.",
     content: (
       <div className="prose-content">
         <p>
           Agentic commerce was the buzzword everyone carried into 2026: AI agents that shop, compare, and check out for you. OpenAI planted the flag with{" "}
-          <a href="https://www.cnbc.com/2026/03/20/open-ai-agentic-shopping-etsy-shopify-walmart-amazon.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Instant Checkout</a> &mdash; buy inside ChatGPT from Walmart, Shopify merchants, and Etsy sellers without leaving the chat. Walmart put roughly 200,000 products into it last November. Then the numbers came in. Conversion ran about three times lower than when shoppers clicked through to Walmart.com, partly because the flow forced single-item purchases, every recommendation its own order and its own box, and OpenAI hadn&apos;t even built sales-tax collection yet.
+          <a href="https://www.cnbc.com/2026/03/20/open-ai-agentic-shopping-etsy-shopify-walmart-amazon.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">Instant Checkout</a>: buy inside ChatGPT from Walmart, Shopify merchants, and Etsy sellers without leaving the chat. Walmart put roughly 200,000 products into it last November. Then the numbers came in. Conversion ran about three times lower than when shoppers clicked through to Walmart.com, partly because the flow forced single-item purchases, every recommendation its own order and its own box, and OpenAI hadn&apos;t even built sales-tax collection yet.
         </p>
         <p>
           So Walmart pulled OpenAI&apos;s checkout and put its own agent, Sparky, inside both ChatGPT and Google&apos;s Gemini instead, as a plugin where the platforms never touch the transaction.{" "}
@@ -27,7 +27,7 @@ export const post: Post = {
         </p>
         <h2>If you sell</h2>
         <p>
-          Whatever you sell into this &mdash; retail media, commerce tooling, the brand&apos;s own roadmap &mdash; the pitch that lands answers the new question directly: after the agent, who holds the customer and the data? &ldquo;We connect you to the AI apps&rdquo; is the floor, not the differentiator. Be inside the AI apps, but keep the customer data, the identity, and the checkout on the brand&apos;s side, and in the pitch, say plainly where that data lives, because that&apos;s the question buyers will press on.
+          Whatever you sell into this (retail media, commerce tooling, the brand&apos;s own roadmap), the pitch that lands answers the new question directly: after the agent, who holds the customer and the data? &ldquo;We connect you to the AI apps&rdquo; is the floor, not the differentiator. Be inside the AI apps, but keep the customer data, the identity, and the checkout on the brand&apos;s side, and in the pitch, say plainly where that data lives, because that&apos;s the question buyers will press on.
         </p>
         <h2>If you buy</h2>
         <p>
@@ -35,7 +35,7 @@ export const post: Post = {
         </p>
         <h2>The line worth holding</h2>
         <p>
-          Walmart can dictate terms because it has the scale to be its own destination and the clout to make OpenAI and Google take Sparky on Walmart&apos;s terms. Most brands have neither. So the move for everyone smaller is to decide now what you will never rent &mdash; customer identity, first-party data, the direct line to the buyer &mdash; and treat platform distribution as borrowed reach, not a home. The agents are coming to stand between you and your customer. Walmart just showed you can let them in without giving them the house.
+          Walmart can dictate terms because it has the scale to be its own destination and the clout to make OpenAI and Google take Sparky on Walmart&apos;s terms. Most brands have neither. So the move for everyone smaller is to decide now what you will never rent (customer identity, first-party data, the direct line to the buyer), and treat platform distribution as borrowed reach, not a home. The agents are coming to stand between you and your customer. Walmart just showed you can let them in without giving them the house.
         </p>
       </div>
     ),
