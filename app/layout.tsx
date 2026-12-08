@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Chris Dorsey — Enterprise Seller & AI-Native Builder",
     description:
-      "16 years selling AI and MadTech to Fortune 500 buyers before the budget line existed. He builds with the same tools, and Campsite Ranger, his solo build, has over 600 users, more than 100 of them paying.",
+      "16 years selling AI and MadTech to Fortune 500 buyers before the budget line existed. He builds with the same tools, and Campsite Ranger, his solo build, is used by over 800 Coloradans.",
     url: "https://chrisdorsey.co",
     siteName: "Christopher Dorsey",
     type: "profile",
