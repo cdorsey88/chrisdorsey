@@ -22,7 +22,7 @@ const stats: Stat[] = [
   { prefix: "", end: 8, suffix: "-figure", text: "8-figure", label: "Client relationships managed", sub: "Fortune 500 books of business" },
   { prefix: "", end: 3, suffix: "", label: "Categories sold before budget lines existed", sub: "AI acquisition, contextual, answer-engine" },
   { prefix: "$", end: 100, suffix: "M+", label: "Pitch-win streak", sub: "CP+B, first proactive new-business function" },
-  { prefix: "", end: 108, suffix: "%", label: "Net revenue retention", sub: "Fastly, technical buyers" },
+  { prefix: "", end: 108, suffix: "%", label: "Net revenue retention", sub: "Fastly, selling on usage" },
   { prefix: "", end: 60, suffix: "%", label: "Book growth in one year", sub: "Oracle Advertising, $3.1M to $4.9M" },
   { prefix: "$", end: 4, suffix: "M+", label: "Enterprise RFPs led and won", sub: "Oracle Advertising, Fortune 500 evaluations" },
   { prefix: "", end: 124, suffix: "%", label: "Quota attainment", sub: "Oracle Advertising, after they recruited me back to lead the largest clients like Amazon, J&J, and Pepsi" },
