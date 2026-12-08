@@ -53,6 +53,16 @@ const STORIES: Story[] = [
       "The campaigns were Thursday Night Football promotion, Prime Day promotion and Amazon Pharmacy advertising. Each had its own audience and its own goal. All three ran on the same targeting.",
     ],
   },
+  {
+    id: "imax-eight-people",
+    title: "Eight people against the agencies IMAX already knew",
+    meta: "Indie NYC agency · IMAX · 2013",
+    paragraphs: [
+      "I was the first hire at an independent agency in New York. We had eight people working full-time when we went after IMAX's creative agency-of-record account.",
+      "The competition was legacy industry leaders, agencies with thousands of employees. We won the account.",
+      "Our campaign repositioned the IMAX brand around intensity. I grew the shop's revenue 300% in a year.",
+    ],
+  },
 ];
 
 const storiesJsonLd = {
