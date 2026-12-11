@@ -69,6 +69,16 @@ export default function AboutPage() {
           <CareerEras />
         </div>
 
+        <div className="px-7 py-10 text-center">
+          <Link
+            href="/deal-stories"
+            className="inline-flex items-center gap-1.5 font-semibold rounded-full lift"
+            style={{ fontSize: 15, padding: "12px 22px", background: INK, color: "#fff", border: `2px solid ${INK}` }}
+          >
+            Read the deal stories <ArrowUpRight className="w-4 h-4" />
+          </Link>
+        </div>
+
         <OffTheClock />
 
         <section id="connect" className="px-7 pt-10 pb-12" style={{ background: CREAM2, borderBottom: `3px solid ${INK}` }}>
