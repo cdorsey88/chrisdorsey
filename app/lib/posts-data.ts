@@ -17,6 +17,17 @@ export type PostMeta = {
 
 export const posts: PostMeta[] = [
   {
+    slug: "post-100-graded-my-calls",
+    title: "I made 48 calls in 99 posts. Here’s how they held up.",
+    date: "Dec 11, 2026",
+    readTime: "6 min",
+    excerpt:
+      "I went back through my first 99 posts and pulled every call specific enough to check. Sixteen have resolved, and the misses share a pattern: I spot where pressure is building and miss the quarter it hits a P&L.",
+    tag: "Sales",
+    color: "from-teal-700 to-amber-500",
+    tldr: "This is my 100th post. In the first 99 I made about 48 calls specific enough to check, and I’ve graded the ones that have resolved. Sixteen have. Eight were right or mostly right, five were half right and three were wrong or headed that way. The misses follow a pattern. I’m good at spotting where the pressure is building and bad at guessing when it’ll show up in someone’s earnings. If you write about this industry, grade your forecasts in public, the way every seller does at quarter end.",
+  },
+  {
     slug: "cio-stop-rules-ai-pilots",
     series: "before-the-budget-line",
     title: "Only 31% of CIOs have a rule for killing an AI pilot. Sellers should bring one.",
