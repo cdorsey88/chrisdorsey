@@ -1,4 +1,5 @@
 import type { Post } from "./types";
+import { post as pP100GradedMyCalls } from "./post-100-graded-my-calls";
 import { post as pCSRAP } from "./cio-stop-rules-ai-pilots";
 import { post as pVCOMT } from "./vibe-code-objection-month-three";
 import { post as pCWAISU } from "./cyber-week-agent-influenced-sales-uncounted";
@@ -101,6 +102,7 @@ import { post as p56 } from "./selling-ai-skeptical-buyers";
 
 export type { Post } from "./types";
 export const posts: Post[] = [
+  pP100GradedMyCalls,
   pCSRAP,
   pVCOMT,
   pCWAISU,
