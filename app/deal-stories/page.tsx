@@ -9,7 +9,7 @@ const TEAL = "#0E9F86";
 const ACID = "#C7F03A";
 
 const DESCRIPTION =
-  "Short accounts of enterprise deals Chris Dorsey sold, from a $200K AI pilot that became a contract worth more than $1M to an Amazon account grown from $10M to $12.5M.";
+  "Short accounts of enterprise deals Chris Dorsey sold, from a $200K AI pilot that became a contract worth more than $1M to an Amazon account grown from $10M to $12.5M and an IMAX win by an eight-person agency.";
 
 export const metadata: Metadata = {
   title: "Deal stories — Christopher Dorsey",
