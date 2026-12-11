@@ -35,7 +35,7 @@ const MountainMark = ({ id = "for-mtn" }: { id?: string }) => (
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return Object.keys(companyPages).map((company) => ({ company }));
+  return Object.keys(companyPages).filter((company) => company !== "example").map((company) => ({ company }));
 }
 
 export async function generateMetadata({
