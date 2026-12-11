@@ -133,13 +133,22 @@ function ProofStrip() {
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div className="inline-block text-xs uppercase tracking-widest px-3 py-1 rounded-full font-bold" style={{ color: INK, background: ACID }}>Track record</div>
-          <Link
-            href="/track-record"
-            className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full text-sm lift"
-            style={{ background: TEAL, color: "#fff" }}
-          >
-            See the full track record <ArrowUpRight className="w-4 h-4" />
-          </Link>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href="/deal-stories"
+              className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full text-sm lift"
+              style={{ background: "transparent", color: PAPER, border: `2px solid ${PAPER}` }}
+            >
+              Read the deal stories
+            </Link>
+            <Link
+              href="/track-record"
+              className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full text-sm lift"
+              style={{ background: TEAL, color: "#fff" }}
+            >
+              See the full track record <ArrowUpRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
         <div ref={ref} className="grid grid-cols-2 md:grid-cols-4 gap-x-5 sm:gap-x-8 gap-y-8">
           {bandStats.map((stat) => (
